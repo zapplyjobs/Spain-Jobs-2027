@@ -371,7 +371,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **HP Inc** | Graduate Commercial Inside Account Executive with German | Sant Cugat del Valles | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3169094?s=gh-spain-jobs-2027) |
 | **Veolia Environnement SA** | Ingeniero/a Responsable de Electromecánica, Montajes y Obras. | Maspalomas, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164542239?s=gh-spain-jobs-2027) |
 | **KION Group** | Sales Representative | Gavà | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0097994?s=gh-spain-jobs-2027) |
-| **ABB** | Sales Specialist Barcelona | Sant Quirze del Valles | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054010?s=gh-spain-jobs-2027) |
+| **ABB** | Sales Specialist Barcelona | Sant Quirze del Valles | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00054010?s=gh-spain-jobs-2027) |
 | **Thomson Reuters** | Technical Account Engineer | Madrid Madrid, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thomsonreuters-external-career-site-JREQ205676?s=gh-spain-jobs-2027) |
 
 <p align="center">Apply for more jobs at</p>
