@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Sopra Steria** | Python Software Engineer | Madrid, ES | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-SopraSteria1-744000166397399?s=gh-spain-jobs-2027) |
+| **Sopra Steria** | Python Software Engineer | Madrid, ES | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-SopraSteria1-744000166397399?s=gh-spain-jobs-2027) |
 | **Hitachi** | IT Cybersecurity Engineer | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hitachi-hitachi-R0130659?s=gh-spain-jobs-2027) |
 | **Johnson Controls** | Service Program Manager EMEA - Fire & Security | Madrid-Madrid-Spain, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30287126?s=gh-spain-jobs-2027) |
 | **Sopra Steria** | Desarrollador/a ADA | Madrid, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-SopraSteria1-744000166220354?s=gh-spain-jobs-2027) |
@@ -141,7 +141,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Hitachi** | High Voltage Products Engineer (AI Applications) | Madrid Spain, ES +4 more | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hitachi-hitachi-R0122133?s=gh-spain-jobs-2027) |
+| **Hitachi** | High Voltage Products Engineer (AI Applications) | Madrid Spain, ES +4 more | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hitachi-hitachi-R0122133?s=gh-spain-jobs-2027) |
 | **KION Group** | Steering Solutions & AI Enablement Specialist | Pallejà | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-kiongroup-kiongroup-JR-0100029?s=gh-spain-jobs-2027) |
 | **Santander** | AI & Automation Expert – Finance, Investments & Financial Risk | Madrid, ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-santander-santandercareers-Req1640703?s=gh-spain-jobs-2027) |
 | **Celonis** | Intern AI & Management Consulting (Agentic Customer Journey) | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-celonis-8222490003?s=gh-spain-jobs-2027) |
@@ -166,9 +166,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Abbott** | Operator Production - Nutrition Supply Chain - Granada | Spain - Granada, ES | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abbott-abbottcareers-31168739?s=gh-spain-jobs-2027) |
-| **Abbott** | Operator Production - Abbott Supply Chain- Granada | Spain - Granada, ES | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abbott-abbottcareers-31168528?s=gh-spain-jobs-2027) |
-| **Thermo Fisher Scientific** | Intern - FSP Clinical Operations | Madrid | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01371654?s=gh-spain-jobs-2027) |
+| **Abbott** | Operator Production - Nutrition Supply Chain - Granada | Spain - Granada, ES | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abbott-abbottcareers-31168739?s=gh-spain-jobs-2027) |
+| **Abbott** | Operator Production - Abbott Supply Chain- Granada | Spain - Granada, ES | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abbott-abbottcareers-31168528?s=gh-spain-jobs-2027) |
+| **Thermo Fisher Scientific** | Intern - FSP Clinical Operations | Madrid | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thermofisher-thermofishercareers-R-01371654?s=gh-spain-jobs-2027) |
 | **ABB** | Field Service Engineer - Motors and Generators | Madrid Madrid Spain, ES +1 more | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-abb-external-career-page-JR00053072?s=gh-spain-jobs-2027) |
 | **Veolia Environnement SA** | Técnico/a de Control de Vertidos y Alcantarillado | Guardamar del Segura, ES | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166401544?s=gh-spain-jobs-2027) |
 | **Bureau Veritas** | Alcobendas Técnicoa Eléctrico | Spain | First seen 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/successfactors-bureauveritas-1464931033?s=gh-spain-jobs-2027) |
@@ -231,26 +231,26 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Hitachi** | Primary Engineer | Madrid | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hitachi-hitachi-R0153322?s=gh-spain-jobs-2027) |
-| **Fresenius Medical Care** | Enfermera/o (Antequera) | Málaga | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0280741?s=gh-spain-jobs-2027) |
-| **Santander** | Digital Onboarding & Acquisition Specialist - Digital Channels (Openbank) | Madrid, ES | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-santander-santandercareers-Req1598736?s=gh-spain-jobs-2027) |
-| **Santander** | Workforce Management Forecasting & Planning Analyst - Openbank | Boadilla del Monte, ES | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-santander-santandercareers-Req1637444?s=gh-spain-jobs-2027) |
-| **Motorola Solutions** | Retail Vertical Customer Account Manager - Continental Europe | Madrid | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71520?s=gh-spain-jobs-2027) |
-| **HPE** | Compute Digital Sales - Part time Intern | Barcelona | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-acjobsite-1217182?s=gh-spain-jobs-2027) |
-| **HPE (University)** | Compute Digital Sales - Part time Intern | Barcelona | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1217182?s=gh-spain-jobs-2027) |
-| **CrowdStrike** | Platform Professional Services, Analyst (Remote, ESP) | Spain | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R31208?s=gh-spain-jobs-2027) |
-| **AstraZeneca** | Exposure Management Engineer - Evinova | Spain - Barcelona, ES | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266194?s=gh-spain-jobs-2027) |
-| **Dexcom** | Commercial Execution & Enablement Manager – Healthcare – Barcelona | Barcelona | 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dexcom-dexcom-JR121346?s=gh-spain-jobs-2027) |
-| **Philips** | Tik Tok Account Manager Spain | Madrid, ES | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-562458?s=gh-spain-jobs-2027) |
-| **Deutsche Bank** | Private Banking Specialist (Alicante)  (f/m/x) | Alicante O.P., ES | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-db-dbwebsite-R0459865?s=gh-spain-jobs-2027) |
-| **Deutsche Bank** | Graduate Programme Wealth Management 2027 - Madrid (f/m/x) | Madrid Paseo Castellana 18, ES | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-db-dbwebsite-R0459473?s=gh-spain-jobs-2027) |
-| **Insulet Corporation** | Territory Manager Norte de España (Asturias, León, Cantabria) | Madrid | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19496?s=gh-spain-jobs-2027) |
-| **Insulet Corporation** | Territory Manager - Andalucia | Seville | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19489?s=gh-spain-jobs-2027) |
-| **BP** | Rotating Equipment Technician | Spain - Castellón, ES | 19m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bpinternational-bpprivateexternalcareers-RQ116189?s=gh-spain-jobs-2027) |
-| **PricewaterhouseCoopers** | Junior Auditoría y Riesgos Tecnológicos (GRC IT) | Madrid, ES | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pwc-global-campus-careers-779400WD?s=gh-spain-jobs-2027) |
-| **PricewaterhouseCoopers** | Consultoria de Negocio   Beca   Technology   Enero 2027 | Madrid, ES | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pwc-global-campus-careers-779350WD?s=gh-spain-jobs-2027) |
-| **PricewaterhouseCoopers** | PwC   Administrativo/a - Bilbao | Bilbao, ES | 28m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pwc-global-campus-careers-779199WD?s=gh-spain-jobs-2027) |
-| **AspenTech** | Project Engineer | Madrid, ES | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aspentech-aspentech-R9718?s=gh-spain-jobs-2027) |
+| **Hitachi** | Primary Engineer | Madrid | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hitachi-hitachi-R0153322?s=gh-spain-jobs-2027) |
+| **Fresenius Medical Care** | Enfermera/o (Antequera) | Málaga | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0280741?s=gh-spain-jobs-2027) |
+| **Santander** | Digital Onboarding & Acquisition Specialist - Digital Channels (Openbank) | Madrid, ES | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-santander-santandercareers-Req1598736?s=gh-spain-jobs-2027) |
+| **Santander** | Workforce Management Forecasting & Planning Analyst - Openbank | Boadilla del Monte, ES | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-santander-santandercareers-Req1637444?s=gh-spain-jobs-2027) |
+| **Motorola Solutions** | Retail Vertical Customer Account Manager - Continental Europe | Madrid | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71520?s=gh-spain-jobs-2027) |
+| **HPE** | Compute Digital Sales - Part time Intern | Barcelona | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-acjobsite-1217182?s=gh-spain-jobs-2027) |
+| **HPE (University)** | Compute Digital Sales - Part time Intern | Barcelona | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1217182?s=gh-spain-jobs-2027) |
+| **CrowdStrike** | Platform Professional Services, Analyst (Remote, ESP) | Spain | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R31208?s=gh-spain-jobs-2027) |
+| **AstraZeneca** | Exposure Management Engineer - Evinova | Spain - Barcelona, ES | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266194?s=gh-spain-jobs-2027) |
+| **Dexcom** | Commercial Execution & Enablement Manager – Healthcare – Barcelona | Barcelona | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dexcom-dexcom-JR121346?s=gh-spain-jobs-2027) |
+| **Philips** | Tik Tok Account Manager Spain | Madrid, ES | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-philips-jobs-and-careers-562458?s=gh-spain-jobs-2027) |
+| **Deutsche Bank** | Private Banking Specialist (Alicante)  (f/m/x) | Alicante O.P., ES | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-db-dbwebsite-R0459865?s=gh-spain-jobs-2027) |
+| **Deutsche Bank** | Graduate Programme Wealth Management 2027 - Madrid (f/m/x) | Madrid Paseo Castellana 18, ES | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-db-dbwebsite-R0459473?s=gh-spain-jobs-2027) |
+| **Insulet Corporation** | Territory Manager Norte de España (Asturias, León, Cantabria) | Madrid | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19496?s=gh-spain-jobs-2027) |
+| **Insulet Corporation** | Territory Manager - Andalucia | Seville | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19489?s=gh-spain-jobs-2027) |
+| **BP** | Rotating Equipment Technician | Spain - Castellón, ES | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bpinternational-bpprivateexternalcareers-RQ116189?s=gh-spain-jobs-2027) |
+| **PricewaterhouseCoopers** | Junior Auditoría y Riesgos Tecnológicos (GRC IT) | Madrid, ES | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pwc-global-campus-careers-779400WD?s=gh-spain-jobs-2027) |
+| **PricewaterhouseCoopers** | Consultoria de Negocio   Beca   Technology   Enero 2027 | Madrid, ES | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pwc-global-campus-careers-779350WD?s=gh-spain-jobs-2027) |
+| **PricewaterhouseCoopers** | PwC   Administrativo/a - Bilbao | Bilbao, ES | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pwc-global-campus-careers-779199WD?s=gh-spain-jobs-2027) |
+| **AspenTech** | Project Engineer | Madrid, ES | 54m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-aspentech-aspentech-R9718?s=gh-spain-jobs-2027) |
 | **Baxter International** | Sales Representative, Advanced Surgery (Barcelona) | Barcelona, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-baxter-baxter-JR-214075?s=gh-spain-jobs-2027) |
 | **Bureau Veritas** | Bilbao Inspectora NDT | Spain | First seen 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/successfactors-bureauveritas-1465014933?s=gh-spain-jobs-2027) |
 | **Bureau Veritas** | Sevilla Auxiliar administrativoa CIT | Spain | First seen 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/successfactors-bureauveritas-1464996333?s=gh-spain-jobs-2027) |
@@ -258,11 +258,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Hudl** | Sales Development Representative | Barcelona | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-hudl-8467381?s=gh-spain-jobs-2027) |
 | **Sopra Steria** | Consultor/a de Fondos Europeos | Sevilla, ES | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-SopraSteria1-744000166404969?s=gh-spain-jobs-2027) |
 | **Veolia Environnement SA** | Operario/a Red de Saneamiento | Albacete, ES | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166398789?s=gh-spain-jobs-2027) |
-| **Veolia Environnement SA** | Operario/a EDAR | Albacete, ES | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166397299?s=gh-spain-jobs-2027) |
+| **Veolia Environnement SA** | Operario/a EDAR | Albacete, ES | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166397299?s=gh-spain-jobs-2027) |
 | **Boston Scientific** | Talent Community: EMEA Business Assistant | Madrid | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-bostonscientific-563602814112228?s=gh-spain-jobs-2027) |
 | **Thales** | HW Quality Assurance | Madrid Tres Cantos, ES | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thales-careers-R0343418?s=gh-spain-jobs-2027) |
 | **Hilton** | Guest Service Agent | Barcelona | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/oracle-hilton-234666?s=gh-spain-jobs-2027) |
-| **Thales** | ICS Consultant | Madrid Emilio Vargas, ES | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thales-careers-R0349587?s=gh-spain-jobs-2027) |
+| **Thales** | ICS Consultant | Madrid Emilio Vargas, ES | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-thales-careers-R0349587?s=gh-spain-jobs-2027) |
 | **Sopra Steria** | Consultor/a Tecnológico de Desarrollo de Negocio | Madrid, ES | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-SopraSteria1-744000166262539?s=gh-spain-jobs-2027) |
 | **Sopra Steria** | OpenShift Administrator | Madrid, ES | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-SopraSteria1-744000166241400?s=gh-spain-jobs-2027) |
 | **Scopely** | Producer - Stumble Guys! | ES - Barcelona | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-scopely-5506383008?s=gh-spain-jobs-2027) |
