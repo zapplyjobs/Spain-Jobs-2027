@@ -65,13 +65,13 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Equinix** | Managed Svcs Security Engineer | Madrid, ES | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-equinix-external-JR-164452?s=gh-spain-jobs-2027) |
-| **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern | Spain - Barcelona | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56893?s=gh-spain-jobs-2027) |
-| **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern | Spain - Barcelona | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56891?s=gh-spain-jobs-2027) |
+| **Equinix** | Managed Svcs Security Engineer | Madrid, ES | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-equinix-external-JR-164452?s=gh-spain-jobs-2027) |
+| **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern | Spain - Barcelona | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56893?s=gh-spain-jobs-2027) |
+| **Dow Jones** | Spring 2027 Internship Program - Software Engineering Intern | Spain - Barcelona | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56891?s=gh-spain-jobs-2027) |
 | **HP Inc** | Cybersecurity Threat Detection & Response Engineer | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3162501?s=gh-spain-jobs-2027) |
 | **Elastic** | Software Engineer II – Platform Observability & Analytics | Spain | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-elastic-8412118?s=gh-spain-jobs-2027) |
 | **Santander** | Risk Technology Risk & Cybersecurity Specialist III | Boadilla del Monte, ES | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-santander-santandercareers-Req1501427?s=gh-spain-jobs-2027) |
-| **Sopra Steria** | Desarrollador/a Backend experiencia Tesorería | Madrid, ES | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-SopraSteria1-744000166608191?s=gh-spain-jobs-2027) |
+| **Sopra Steria** | Desarrollador/a Backend experiencia Tesorería | Madrid, ES | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-SopraSteria1-744000166608191?s=gh-spain-jobs-2027) |
 | **Sopra Steria** | DataStage Developer | Madrid, ES | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-SopraSteria1-744000166598980?s=gh-spain-jobs-2027) |
 | **Sopra Steria** | Python Software Engineer | Madrid, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-SopraSteria1-744000166397399?s=gh-spain-jobs-2027) |
 | **Johnson Controls** | Service Program Manager EMEA - Fire & Security | Madrid-Madrid-Spain, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-jci-jci-WD30287126?s=gh-spain-jobs-2027) |
@@ -124,8 +124,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Spain - Barcelona | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56890?s=gh-spain-jobs-2027) |
-| **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Spain - Barcelona | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56889?s=gh-spain-jobs-2027) |
+| **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Spain - Barcelona | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56890?s=gh-spain-jobs-2027) |
+| **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Spain - Barcelona | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56889?s=gh-spain-jobs-2027) |
 | **Cigna** | Data Scientist - Cigna Healthcare | Madrid | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-cigna-cignacareers-26014831?s=gh-spain-jobs-2027) |
 | **HP Inc** | AI Lab - Junior Machine Learning Engineer | Sant Cugat del Valles | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3151000?s=gh-spain-jobs-2027) |
 | **GE Vernova** | Mechanical Analytics Engineer | Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5058086?s=gh-spain-jobs-2027) |
@@ -175,11 +175,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Equinix** | Técnico de Logística y Mantenimiento de Centro de Datos | MD3x Madrid, ES | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-equinix-external-JR-164991?s=gh-spain-jobs-2027) |
-| **Equinix** | Tecnico de Mantenimiento de Infraestructuras Criticas (nivel III) | Madrid, ES | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-equinix-external-JR-164048?s=gh-spain-jobs-2027) |
-| **Dow Jones** | Spring 2027 Internship Program - Tech Operations Intern | Spain - Barcelona | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56894?s=gh-spain-jobs-2027) |
+| **Equinix** | Técnico de Logística y Mantenimiento de Centro de Datos | MD3x Madrid, ES | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-equinix-external-JR-164991?s=gh-spain-jobs-2027) |
+| **Equinix** | Tecnico de Mantenimiento de Infraestructuras Criticas (nivel III) | Madrid, ES | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-equinix-external-JR-164048?s=gh-spain-jobs-2027) |
+| **Dow Jones** | Spring 2027 Internship Program - Tech Operations Intern | Spain - Barcelona | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56894?s=gh-spain-jobs-2027) |
 | **Motorola Solutions** | Vertical Sales Specialist – Special Operations & Tactical Communications | Spain Offsite | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71519?s=gh-spain-jobs-2027) |
-| **PricewaterhouseCoopers** | Deals   Consultor/a Real Estate (Departamento Técnico) - Granada | Granada, ES | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pwc-global-campus-careers-779051WD?s=gh-spain-jobs-2027) |
+| **PricewaterhouseCoopers** | Deals   Consultor/a Real Estate (Departamento Técnico) - Granada | Granada, ES | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-pwc-global-campus-careers-779051WD?s=gh-spain-jobs-2027) |
 | **Veolia Environnement SA** | Técnico/a de Selección | Sevilla, ES | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166633249?s=gh-spain-jobs-2027) |
 | **Veolia Environnement SA** | Técnico/a de Mantenimiento Electromecánico/a | Illescas, ES | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166600054?s=gh-spain-jobs-2027) |
 | **Veolia Environnement SA** | Técnico/a de Asistencia Técnica (SAT) - Frigorista | Murcia, ES | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166599379?s=gh-spain-jobs-2027) |
@@ -236,15 +236,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Teledyne** | New Product Engineer | Spain- Sevilla, ES | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-flir-flircareers-REQ35613?s=gh-spain-jobs-2027) |
-| **CrowdStrike** | Sales Excellence Elite Intern (Remote, ESP) | Spain - Barcelona, ES | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R30658?s=gh-spain-jobs-2027) |
-| **Nike** | Nike Store Associate (Athlete) - ALICANTE - Contrato Duración Determinada - Part Time (20hs) | Alicante | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nike-nke-R-98794?s=gh-spain-jobs-2027) |
-| **Danaher** | Sales Representative | Barcelona | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1320152?s=gh-spain-jobs-2027) |
-| **Dow Jones** | Spring 2027 Internship Program - Product Designer Intern | Spain - Barcelona | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56887?s=gh-spain-jobs-2027) |
-| **Dow Jones** | Spring 2027 Internship Program - Automation & Reporting Intern | Spain - Barcelona | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56885?s=gh-spain-jobs-2027) |
-| **Dow Jones** | Spring 2027 Internship Program - Data, Risk & Research Intern | Spain - Barcelona | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56878?s=gh-spain-jobs-2027) |
-| **Air Liquide** | PROJECT MANAGER (m/f) | Spain | 44m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-airliquidehr-airliquideexternalcareer-R10106064?s=gh-spain-jobs-2027) |
-| **HPE (University)** | Country HR Specialist | Barcelona | 54m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218778?s=gh-spain-jobs-2027) |
+| **Teledyne** | New Product Engineer | Spain- Sevilla, ES | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-flir-flircareers-REQ35613?s=gh-spain-jobs-2027) |
+| **CrowdStrike** | Sales Excellence Elite Intern (Remote, ESP) | Spain - Barcelona, ES | 39m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R30658?s=gh-spain-jobs-2027) |
+| **Nike** | Nike Store Associate (Athlete) - ALICANTE - Contrato Duración Determinada - Part Time (20hs) | Alicante | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-nike-nke-R-98794?s=gh-spain-jobs-2027) |
+| **Danaher** | Sales Representative | Barcelona | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1320152?s=gh-spain-jobs-2027) |
+| **Dow Jones** | Spring 2027 Internship Program - Product Designer Intern | Spain - Barcelona | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56887?s=gh-spain-jobs-2027) |
+| **Dow Jones** | Spring 2027 Internship Program - Automation & Reporting Intern | Spain - Barcelona | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56885?s=gh-spain-jobs-2027) |
+| **Dow Jones** | Spring 2027 Internship Program - Data, Risk & Research Intern | Spain - Barcelona | 40m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56878?s=gh-spain-jobs-2027) |
+| **Air Liquide** | PROJECT MANAGER (m/f) | Spain | 49m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-airliquidehr-airliquideexternalcareer-R10106064?s=gh-spain-jobs-2027) |
+| **HPE (University)** | Country HR Specialist | Barcelona | 59m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hpe-jobsathpe-1218778?s=gh-spain-jobs-2027) |
 | **HP Inc** | Graduate Commercial Inside Account Executive with French | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3169093?s=gh-spain-jobs-2027) |
 | **HP Inc** | Graduate Commercial Inside Account Executive with German | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3169094?s=gh-spain-jobs-2027) |
 | **HP Inc** | Graduate Commercial Inside Account Executive with English | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3169095?s=gh-spain-jobs-2027) |
@@ -268,12 +268,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Eurofins** | Data Processing Executive | Barcelona, ES | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166712859?s=gh-spain-jobs-2027) |
 | **Boston Scientific** | Regulatory Compliance Specialist EMEA | Madrid | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/eightfold-bostonscientific-563602814074285?s=gh-spain-jobs-2027) |
 | **Fresenius Medical Care** | Médico General (Villanueva de la Serena) | Badajoz | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-freseniusmedicalcare-fme-R0280539?s=gh-spain-jobs-2027) |
-| **Celonis** | Intern Online Training Translation (Spanish & French speaking) | Madrid | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-celonis-8209111003?s=gh-spain-jobs-2027) |
+| **Celonis** | Intern Online Training Translation (Spanish & French speaking) | Madrid | 11h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/greenhouse-celonis-8209111003?s=gh-spain-jobs-2027) |
 | **Veolia Environnement SA** | Oficial 1ª mantenimiento (Temporal) M/H- Sant Cugat | Barcelona, ES | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166644280?s=gh-spain-jobs-2027) |
 | **Eurofins** | QA Technician | Madrid, ES | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-Eurofins-744000166644159?s=gh-spain-jobs-2027) |
 | **Veolia Environnement SA** | Multitécnica/o de mantenimiento Aviles | Gijón, ES | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166639761?s=gh-spain-jobs-2027) |
 | **Veolia Environnement SA** | Técnica/o de mantenimiento de instalaciones térmicas/climatización para hospital en Aviles | Asturias, ES | 13h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166639679?s=gh-spain-jobs-2027) |
-| **Microsoft** | Logistics Technician | Madrid | 14h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070872?s=gh-spain-jobs-2027) |
+| **Microsoft** | Logistics Technician | Madrid | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/microsoft-200070872?s=gh-spain-jobs-2027) |
 | **BP** | Temporary Process Control Engineer | Spain - Castellón, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-bpinternational-bpprivateexternalcareers-RQ118690?s=gh-spain-jobs-2027) |
 | **Deutsche Bank** | Private Banking Specialist (Alicante)  (f/m/x) | Alicante O.P., ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-db-dbwebsite-R0459865?s=gh-spain-jobs-2027) |
 | **Deutsche Bank** | Graduate Programme Wealth Management 2027 - Madrid (f/m/x) | Madrid Paseo Castellana 18, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-db-dbwebsite-R0459473?s=gh-spain-jobs-2027) |
