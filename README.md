@@ -240,7 +240,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **HP Inc** | DataPipeline CA SW | Sant Cugat del Valles | 59m | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3165593?s=gh-spain-jobs-2027) |
+| **HP Inc** | DataPipeline CA SW | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-hp-externalcareersite-3165593?s=gh-spain-jobs-2027) |
 | **Veolia Environnement SA** | Administrativo/a PRL – CAE | Barcelona, ES | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166785554?s=gh-spain-jobs-2027) |
 | **Dow Jones** | Spring 2027 Internship Program - Product Designer Intern | Spain - Barcelona, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56887?s=gh-spain-jobs-2027) |
 | **Dow Jones** | Spring 2027 Internship Program - Automation & Reporting Intern | Spain - Barcelona, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://zapply.jobs/l/d/workday-dowjones-dow-jones-career-Job_Req_56885?s=gh-spain-jobs-2027) |
