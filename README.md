@@ -235,7 +235,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **HPE** | Digital Sales Representative, French Speaker | Barcelona | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Barcelona-Barcelona-Spain/Digital-Sales-Representative--French-Speaker_1214751-3?utm_source=zapply) |
+| **HPE** | Digital Sales Representative, French Speaker | Barcelona | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Barcelona-Barcelona-Spain/Digital-Sales-Representative--French-Speaker_1214751-3?utm_source=zapply) |
 | **HP Inc** | DataPipeline CA SW | Sant Cugat del Valles | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/DataPipeline-CA-SW_3165593-2?utm_source=zapply) |
 | **Veolia Environnement SA** | Administrativo/a PRL – CAE | Barcelona, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166785554?utm_source=zapply) |
 | **ABB** | Servo & Motion Control Application Engineer | Sant Quirze del Valles | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Sant-Quirze-del-Valles-Barcelona-Spain/Servo---Motion-Control-Application-Engineer_JR00049686?utm_source=zapply) |
