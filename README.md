@@ -126,7 +126,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **AstraZeneca** | Business analyst for Advanced Analytics & Data management | Spain - Barcelona, ES | 9m | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Spain---Barcelona/Business-Analyst---Data-Management-Lead_R-259410-1?utm_source=zapply) |
+| **AstraZeneca** | Business analyst for Advanced Analytics & Data management | Spain - Barcelona, ES | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Spain---Barcelona/Business-Analyst---Data-Management-Lead_R-259410-1?utm_source=zapply) |
 | **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Spain - Barcelona, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Machine-Learning-Engineer-Intern_Job_Req_56890?utm_source=zapply) |
 | **Dow Jones** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Spain - Barcelona, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Machine-Learning-Engineer-Intern_Job_Req_56889?utm_source=zapply) |
 | **Cigna** | Data Scientist - Cigna Healthcare | Madrid | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Madrid-Spain/Data-Scientist---Cigna-Healthcare_26014831-2?utm_source=zapply) |
@@ -150,8 +150,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Celonis** | Associate Applied (AI) Value Engineer (Iberia/LatAm) - Orbit Program | Madrid | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8234549003?gh_jid=8234549003&utm_source=zapply) |
-| **Celonis** | Associate (AI) Solution Consultant (Iberia/LatAm) - Orbit Program | Madrid | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8218461003?gh_jid=8218461003&utm_source=zapply) |
+| **Celonis** | Associate Applied (AI) Value Engineer (Iberia/LatAm) - Orbit Program | Madrid | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8234549003?gh_jid=8234549003&utm_source=zapply) |
+| **Celonis** | Associate (AI) Solution Consultant (Iberia/LatAm) - Orbit Program | Madrid | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8218461003?gh_jid=8218461003&utm_source=zapply) |
 | **AstraZeneca** | Product Manager - AI | Spain - Barcelona, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Spain---Barcelona/Product-Manager---AI_R-266497-1?utm_source=zapply) |
 | **HP Inc** | ML Ops Engineer | Sant Cugat del Valles | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/ML-Ops-Engineer_3170232-2?utm_source=zapply) |
 | **Salesforce** | AI Builder - Italian Market | Spain - Madrid, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Spain---Madrid/AI-Builder---Italian-Market_JR371642?utm_source=zapply) |
@@ -178,9 +178,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Autodesk** | GTM Support Specialist | EMEA - Spain - Barcelona -... | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443155051060?utm_source=zapply) |
-| **Autodesk** | GTM Support Specialist | EMEA - Spain - Barcelona -... | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443155051602?utm_source=zapply) |
-| **Autodesk** | GTM Support Specialist | EMEA - Spain - Barcelona -... | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443155051072?utm_source=zapply) |
+| **Autodesk** | GTM Support Specialist | EMEA - Spain - Barcelona -... | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443155051060?utm_source=zapply) |
+| **Autodesk** | GTM Support Specialist | EMEA - Spain - Barcelona -... | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443155051602?utm_source=zapply) |
+| **Autodesk** | GTM Support Specialist | EMEA - Spain - Barcelona -... | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://autodesk.eightfold.ai/careers/job/1443155051072?utm_source=zapply) |
 | **Veolia Environnement SA** | Técnico/a de Mantenimiento Polivalente (electricidad y clima) | Alcalá de Henares, ES | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166915439?utm_source=zapply) |
 | **Iberdrola** | TÉCNICO/A CONSTRUCCIÓN LÍNEAS AT | Spain Valladolid, ES +3 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/Spain-Valladolid/TCNICO-A-CONSTRUCCIN-LNEAS-AT_R-35044?utm_source=zapply) |
 | **Santander** | AML & FC Operations Analyst - Openbank | Madrid, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madrid/AML---FC-Operations-Analyst---Openbank_Req1641392-1?utm_source=zapply) |
@@ -246,9 +246,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **AIG** | Trade Credit Underwriting Analyst, Spain | Madrid, ES | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://aig.wd1.myworkdayjobs.com/AIG/job/Madrid/Trade-Credit-Underwriting-Analyst--Spain_JR2604193?utm_source=zapply) |
-| **HP Inc** | Inside Sales Consultant - German Speaking | Sant Cugat del Valles | 29m | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Sales-Consultant---German-Speaking_3168617-1?utm_source=zapply) |
-| **Microsoft** | Data Center Technician | Madrid | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557054174?utm_source=zapply) |
+| **AIG** | Trade Credit Underwriting Analyst, Spain | Madrid, ES | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://aig.wd1.myworkdayjobs.com/AIG/job/Madrid/Trade-Credit-Underwriting-Analyst--Spain_JR2604193?utm_source=zapply) |
+| **HP Inc** | Inside Sales Consultant - German Speaking | Sant Cugat del Valles | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Sales-Consultant---German-Speaking_3168617-1?utm_source=zapply) |
+| **Microsoft** | Data Center Technician | Madrid | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557054174?utm_source=zapply) |
 | **Cohere** | Solutions Architect, Spain | Spain, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903?utm_source=zapply) |
 | **Motorola Solutions** | Vertical Sales Specialist – Unmanned Systems & Tactical MANET | Spain Offsite, ES | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Spain-Offsite-ZES99/Vertical-Sales-Specialist---Unmanned-Systems---Tactical-MANET--Emerging-OEMs-_R71518?utm_source=zapply) |
 | **Danaher** | Credit and Collection Specialist | Madrid | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Madrid-Spain/Credit-and-Collection-Specialist_R1324650-1?utm_source=zapply) |
@@ -256,8 +256,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Johnson & Johnson** | Sales Representative Inmunology - Málaga | Madrid Spain, ES +1 more | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Madrid-Spain/Sales-Representative-Inmunology---Mlaga_R-115688?utm_source=zapply) |
 | **Fresenius Medical Care** | Enfermera/o (Logroño) | Rioja, LA | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/La-Rioja-La-Rioja-Spain/Enfermera-o--Logroo-_R0281084?utm_source=zapply) |
 | **Citi** | Banking, Corporate Banking, Placement Analyst, Madrid - Spain, 2027 - June Start | Madrid  Spain | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://citi.wd5.myworkdayjobs.com/2/job/Madrid--Spain/Banking--Corporate-Banking--Placement-Analyst--Madrid---Spain--2027---June-Start_26994570?utm_source=zapply) |
-| **Hilton** | Assistant Financial Controller - Franchise | Barcelona | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235388?utm_source=zapply) |
-| **American Express** | Compliance Analyst | Madrid | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016192?utm_source=zapply) |
+| **Hilton** | Assistant Financial Controller - Franchise | Barcelona | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/235388?utm_source=zapply) |
+| **American Express** | Compliance Analyst | Madrid | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016192?utm_source=zapply) |
 | **Teledyne** | Production Technician | Spain- Sevilla, ES | 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/Production-Technician_REQ38660?utm_source=zapply) |
 | **Celonis** | Graduated Internship Global Customer Transformation (12 months) | Madrid | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003&utm_source=zapply) |
 | **Red Bull** | Red Bull Student Marketeer Sevilla - CEADE San Isidoro | Seville, ES | 17h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000166996236?utm_source=zapply) |
