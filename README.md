@@ -16,9 +16,9 @@
 <p align="center">🚀 Jobs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spain%20Jobs-662-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
+  <img src="https://img.shields.io/badge/Spain%20Jobs-665-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-73-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
-  <img src="https://img.shields.io/badge/Companies-116-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-118-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Salesforce** | Cloud Account Executive, Regrello (Agentforce Operations) covering EMEA Growth Markets | Spain - Madrid, ES | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Spain---Madrid/Cloud-Account-Executive--Regrello--Agentforce-Operations--covering-EMEA-Growth-Markets_JR369105?utm_source=zapply) |
-| **Santander** | Cybersecurity Risk Specialist | Boadilla del Monte, ES | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Cybersecurity-Risk-Specialist_Req1642269-1?utm_source=zapply) |
+| **Salesforce** | Cloud Account Executive, Regrello (Agentforce Operations) covering EMEA Growth Markets | Spain - Madrid, ES | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Spain---Madrid/Cloud-Account-Executive--Regrello--Agentforce-Operations--covering-EMEA-Growth-Markets_JR369105?utm_source=zapply) |
+| **Santander** | Cybersecurity Risk Specialist | Boadilla del Monte, ES | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Cybersecurity-Risk-Specialist_Req1642269-1?utm_source=zapply) |
 | **Novanta** | Backend Software Engineer (AI Applications) | Barcelona | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Barcelona-Spain---Keonn/AI-Agent-Developer_R009902?utm_source=zapply) |
 | **Microsoft** | Software Engineering INTERN | Barcelona | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557138795?utm_source=zapply) |
 | **NVIDIA** | Senior Solutions Architect, DevOps | Spain, ES +2 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Spain-Remote/Solutions-Architect--DevOps_JR2018680?utm_source=zapply) |
@@ -122,8 +122,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **HP Inc** | Data Analytics & Automation Intern | Sant Cugat del Valles | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2?utm_source=zapply) |
-| **Air Liquide** | Data Analyst Internship (M/F) | Spain | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/Data-Analyst-Internship--M-F-_R10101926?utm_source=zapply) |
+| **Air Liquide** | Data Analyst Internship (M/F) | Spain | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/Data-Analyst-Internship--M-F-_R10101926?utm_source=zapply) |
+| **HP Inc** | Data Analytics & Automation Intern | Sant Cugat del Valles | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2?utm_source=zapply) |
 | **American Express** | Data Analyst - Regulatory Reporting | Madrid | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018138?utm_source=zapply) |
 | **AstraZeneca** | Business analyst for Advanced Analytics & Data management | Spain - Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Spain---Barcelona/Business-Analyst---Data-Management-Lead_R-259410-1?utm_source=zapply) |
 | **Cigna** | Data Scientist - Cigna Healthcare | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Madrid-Spain/Data-Scientist---Cigna-Healthcare_26014831-2?utm_source=zapply) |
@@ -147,7 +147,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Santander** | AI Process Transformation Specialist | Boadilla del Monte, ES | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/AI-Process-Transformation-Specialist_Req1642058?utm_source=zapply) |
+| **Santander** | AI Process Transformation Specialist | Boadilla del Monte, ES | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/AI-Process-Transformation-Specialist_Req1642058?utm_source=zapply) |
 | **Celonis** | Associate Applied (AI) Value Engineer (France) - Orbit Program | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/7986212003?gh_jid=7986212003&utm_source=zapply) |
 | **Celonis** | Associate (AI) Solution Consultant (France) - Orbit Program | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8237073003?gh_jid=8237073003&utm_source=zapply) |
 | **Hitachi** | High Voltage Products Engineer (AI Applications) | Madrid Spain, ES +4 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Spain/AI-Context-Engineer_R0122133?utm_source=zapply) |
@@ -175,8 +175,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **ABB** | HSE Hydro Site Support | Trapagaran | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Trapagaran-Bizkaia-Spain/HSE-Hydro-Site-Support_JR00052809?utm_source=zapply) |
-| **Air Liquide** | TECNICO/A DE MANTENIMIENTO | Spain | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/TECNICO-A-DE-MANTENIMIENTO_R10107468?utm_source=zapply) |
+| **Air Liquide** | TECNICO/A DE MANTENIMIENTO | Spain | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/TECNICO-A-DE-MANTENIMIENTO_R10107468?utm_source=zapply) |
+| **ABB** | HSE Hydro Site Support | Trapagaran | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Trapagaran-Bizkaia-Spain/HSE-Hydro-Site-Support_JR00052809?utm_source=zapply) |
 | **ABB** | Internship: Commercial Support for MOHP Drives | Madrid | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Madrid-Madrid-Spain/Internship--Commercial-Support-for-MOHP-Drives_JR00052921?utm_source=zapply) |
 | **Hudl** | Customer Success Manager II, Scandinavia and Africa | Barcelona | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8497770?utm_source=zapply) |
 | **Hudl** | Customer Success Manager II - Italy and DACH | Barcelona | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8497769?utm_source=zapply) |
@@ -238,23 +238,23 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **ABB** | Sales Specialist - Force Measurement | Madrid Madrid Spain +2 more | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Madrid-Madrid-Spain/Sales-Specialist---Force-Measurement_JR00047560?utm_source=zapply) |
-| **Santander** | Compliance Analyst | Boadilla del Monte, ES | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Compliance-Analyst_Req1635070-1?utm_source=zapply) |
-| **TD Synnex** | Strategic Planner | Barcelona | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Strategic-Planner_R59029?utm_source=zapply) |
-| **Philips** | Clinical Application Specialist Ultrasound Iberia | Madrid, ES | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Madrid/Clinical-Application-Specialist-Ultrasound-Iberia_593429-1?utm_source=zapply) |
-| **HP Inc** | EMEA GSS Digital Enablement Graduate | Sant Cugat del Valles | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/EMEA-GSS-Digital-Enablement-Graduate_3171795-2?utm_source=zapply) |
-| **HPE** | Enterprise Digital Sales Spain | Barcelona | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Barcelona-Barcelona-Spain/Enterprise-Digital-Sales-Spain_1217839?utm_source=zapply) |
-| **HPE** | HPE Networking Digital Sales Account Manager, Finnish Speaker | Barcelona | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Barcelona-Barcelona-Spain/HPE-Networking-Digital-Sales-Account-Manager--Finnish-Speaker_1217543-2?utm_source=zapply) |
-| **Dexcom** | Manager Employee and Labor Relations | Barcelona | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Barcelona-Spain/Manager-Employee-and-Labor-Relations_JR122426-1?utm_source=zapply) |
-| **Air Liquide** | INGENIERO/A DE MANTENIMIENTO | Spain | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/INGENIERO-A-DE-MANTENIMIENTO_R10107460?utm_source=zapply) |
-| **Teledyne** | CAD Design Engineer Intern | Spain- Sevilla, ES | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/CAD-Design-Engineer-Intern_REQ38387?utm_source=zapply) |
-| **Teledyne** | Analog Mixed Signal Design Engineer Intern | Spain- Sevilla, ES | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/Analog-Mixed-Signal-Design-Engineer-Intern_REQ38390?utm_source=zapply) |
-| **Teledyne** | Analog Mixed Signal Design Intern | Spain- Sevilla, ES | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/Analog-Mixed-Signal-Design-Intern_REQ38391?utm_source=zapply) |
-| **PTC** | Business Development Representative - DACH | Barcelona | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Business-Development-Representative---DACH_JR113039?utm_source=zapply) |
-| **CrowdStrike** | Sales Excellence Elite Intern (Barcelona, ESP) | Spain - Barcelona, ES | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Sales-Excellence-Elite-Intern--Remote--ESP-_R30658?utm_source=zapply) |
-| **Johnson & Johnson** | Therapy and Business development Consultant, south Spain (Maternity Cover) | Murcia Region of Murcia Spain,... | 58m | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Murcia-Region-of-Murcia-Spain/Therapy-and-Business-development-Consultant--south-Spain--Maternity-Cover-_R-116453?utm_source=zapply) |
+| **TD Synnex** | Strategic Planner | Barcelona | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Strategic-Planner_R59029?utm_source=zapply) |
+| **HPE** | Enterprise Digital Sales Spain | Barcelona | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Barcelona-Barcelona-Spain/Enterprise-Digital-Sales-Spain_1217839?utm_source=zapply) |
+| **HPE** | HPE Networking Digital Sales Account Manager, Finnish Speaker | Barcelona | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Barcelona-Barcelona-Spain/HPE-Networking-Digital-Sales-Account-Manager--Finnish-Speaker_1217543-2?utm_source=zapply) |
+| **Dexcom** | Manager Employee and Labor Relations | Barcelona | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Barcelona-Spain/Manager-Employee-and-Labor-Relations_JR122426-1?utm_source=zapply) |
+| **Air Liquide** | INGENIERO/A DE MANTENIMIENTO | Spain | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/INGENIERO-A-DE-MANTENIMIENTO_R10107460?utm_source=zapply) |
+| **ABB** | Sales Specialist - Force Measurement | Madrid Madrid Spain +2 more | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Madrid-Madrid-Spain/Sales-Specialist---Force-Measurement_JR00047560?utm_source=zapply) |
+| **Santander** | Compliance Analyst | Boadilla del Monte, ES | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Compliance-Analyst_Req1635070-1?utm_source=zapply) |
+| **Philips** | Clinical Application Specialist Ultrasound Iberia | Madrid, ES | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Madrid/Clinical-Application-Specialist-Ultrasound-Iberia_593429-1?utm_source=zapply) |
+| **HP Inc** | EMEA GSS Digital Enablement Graduate | Sant Cugat del Valles | 27m | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/EMEA-GSS-Digital-Enablement-Graduate_3171795-2?utm_source=zapply) |
+| **Teledyne** | CAD Design Engineer Intern | Spain- Sevilla, ES | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/CAD-Design-Engineer-Intern_REQ38387?utm_source=zapply) |
+| **Teledyne** | Analog Mixed Signal Design Engineer Intern | Spain- Sevilla, ES | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/Analog-Mixed-Signal-Design-Engineer-Intern_REQ38390?utm_source=zapply) |
+| **Teledyne** | Analog Mixed Signal Design Intern | Spain- Sevilla, ES | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://flir.wd1.myworkdayjobs.com/flircareers/job/Spain--Sevilla-TDY/Analog-Mixed-Signal-Design-Intern_REQ38391?utm_source=zapply) |
+| **PTC** | Business Development Representative - DACH | Barcelona | 38m | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Business-Development-Representative---DACH_JR113039?utm_source=zapply) |
+| **CrowdStrike** | Sales Excellence Elite Intern (Barcelona, ESP) | Spain - Barcelona, ES | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Sales-Excellence-Elite-Intern--Remote--ESP-_R30658?utm_source=zapply) |
+| **Johnson & Johnson** | Therapy and Business development Consultant, south Spain (Maternity Cover) | Murcia Region of Murcia Spain,... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Murcia-Region-of-Murcia-Spain/Therapy-and-Business-development-Consultant--south-Spain--Maternity-Cover-_R-116453?utm_source=zapply) |
 | **Abbott** | Junior Field Technical Engineer - NMD - Madrid - Sur - TEMPORAL | Spain - Madrid | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/Junior-Field-Technical-Engineer---NMD---Madrid---Sur---TEMPORAL_31169347-1?utm_source=zapply) |
-| **GE Vernova** | Mechanical Design Engineer | Abanto-Zierbena, ES | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Abanto-Zierbena/Mechanical-Design-Engineer_R5060520-1?utm_source=zapply) |
+| **GE Vernova** | Mechanical Design Engineer | Abanto-Zierbena, ES | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Abanto-Zierbena/Mechanical-Design-Engineer_R5060520-1?utm_source=zapply) |
 | **Bureau Veritas** | Sant Cugat Del Vallés Bcn HR Administration | Spain | First seen 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Sant-Cugat-Del-Vall%C3%A9s-Bcn-HR-Administration/1467384233/?utm_source=zapply) |
 | **ClickHouse** | Enterprise Account Executive - Spain | Spain, ES | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/clickhouse/9ad96e23-63c7-464c-8006-f7d3aaeaaf83?utm_source=zapply) |
 | **Microsoft** | Data Center Technician | Madrid | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557054174?utm_source=zapply) |
@@ -298,10 +298,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **American Express** | Customer Service Credit Specialist - German Speaker | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014947?utm_source=zapply) |
 | **Thomson Reuters** | Sales Development Representative (German Speaking) | Madrid Madrid, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Spain-Madrid-Madrid/Sales-Development-Representative--German-Speaking-_JREQ206495?utm_source=zapply) |
 | **Microsoft** | Digital Account Executive - Italian Speaking | Barcelona | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557131832?utm_source=zapply) |
+| **AIG** | Trade Credit Underwriting Analyst, Spain | Madrid, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://aig.wd1.myworkdayjobs.com/AIG/job/Madrid/Trade-Credit-Underwriting-Analyst--Spain_JR2604193?utm_source=zapply) |
 | **Aveva** | Contract Management Specialist | Madrid | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Madrid-Spain/Contract-Management-Specialist_R013844-1?utm_source=zapply) |
 | **HP Inc** | Inside Software Sales Consultant - German Speaking | Sant Cugat del Valles | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Software-Sales-Consultant---German-Speaking_IST0093-1?utm_source=zapply) |
 | **Dow Jones** | Spring 2027 Internship Program - Data, Risk & Research Intern | Spain - Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Data--Risk---Research-Intern_Job_Req_56878?utm_source=zapply) |
-| **AIG** | Trade Credit Underwriting Analyst, Spain | Madrid, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://aig.wd1.myworkdayjobs.com/AIG/job/Madrid/Trade-Credit-Underwriting-Analyst--Spain_JR2604193?utm_source=zapply) |
 | **Avis Budget Group** | Rental Sales Agent | Madrid Aeropuerto, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/Madrid-Aeropuerto/Rental-Sales-Agent_R0192112?utm_source=zapply) |
 | **Santander** | Back Office Fund Admin | Boadilla del Monte, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Back-Office-Fund-Admin_Req1642052?utm_source=zapply) |
 | **KION Group** | Training Coordinator | Pallejà | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Pallej-Barcelona-Spain/Training-Coordinator_JR-0100071-1?utm_source=zapply) |
@@ -331,12 +331,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Ford Motor Company** | Constraints Analyst | Valencia | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75783?utm_source=zapply) |
 | **American Express** | Compliance Analyst | Madrid | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016192?utm_source=zapply) |
 | **Dell Technologies** | Specialist 1, Inside Product | Spain | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/304013?utm_source=zapply) |
+| **Lilly USA** | Manager - Brand Management | Alcobendas, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/ES-Alcobendas/Manager---Brand-Management_R-117167-1?utm_source=zapply) |
+| **Lilly USA** | Student | Alcobendas, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/ES-Alcobendas/Student_R-117259-1?utm_source=zapply) |
 | **Dow Jones** | Spring 2027 Internship Program - Product Analyst Intern | Spain - Barcelona, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship---Product-Analyst-Intern_Job_Req_56886?utm_source=zapply) |
 | **Dow Jones** | Spring 2027 Internship Program - People Team Intern | Spain - Barcelona, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---People-Team-Intern_Job_Req_56895?utm_source=zapply) |
 | **Air Liquide** | MEDICO/A C4C | Spain | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-DERIO/MEDICO-A-C4C_R10106620?utm_source=zapply) |
 | **Iberdrola** | TEC. NORMALIZACION Y MTTO. TRANSFORMADORES DE ST | Spain | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/Spain-Madrid/TEC-NORMALIZACION-Y-MTTO-INSTALACIONES_R-34646-1?utm_source=zapply) |
-| **Lilly USA** | Manager - Brand Management | Alcobendas, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/ES-Alcobendas/Manager---Brand-Management_R-117167-1?utm_source=zapply) |
-| **Lilly USA** | Student | Alcobendas, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://lilly.wd115.myworkdayjobs.com/cmp/job/ES-Alcobendas/Student_R-117259-1?utm_source=zapply) |
 | **Celonis** | Graduated Internship Global Customer Transformation (12 months) | Madrid | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003&utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
@@ -424,7 +424,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 662 current opportunities from 116 companies**
+**🎯 665 current opportunities from 118 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
