@@ -65,8 +65,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Santander** | Cybersecurity Risk Specialist | Boadilla del Monte, ES | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Cybersecurity-Risk-Specialist_Req1642269-1?utm_source=zapply) |
-| **Salesforce** | Cloud Account Executive, Regrello (Agentforce Operations) covering EMEA Growth Markets | Spain - Madrid, ES | 25m | [<img src="images/apply.png" width="100" alt="Apply">](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Spain---Madrid/Cloud-Account-Executive--Regrello--Agentforce-Operations--covering-EMEA-Growth-Markets_JR369105?utm_source=zapply) |
+| **Santander** | Cybersecurity Risk Specialist | Boadilla del Monte, ES | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Cybersecurity-Risk-Specialist_Req1642269-1?utm_source=zapply) |
+| **Salesforce** | Cloud Account Executive, Regrello (Agentforce Operations) covering EMEA Growth Markets | Spain - Madrid, ES | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Spain---Madrid/Cloud-Account-Executive--Regrello--Agentforce-Operations--covering-EMEA-Growth-Markets_JR369105?utm_source=zapply) |
 | **Novanta** | Backend Software Engineer (AI Applications) | Barcelona | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Barcelona-Spain---Keonn/AI-Agent-Developer_R009902?utm_source=zapply) |
 | **NVIDIA** | Senior Solutions Architect, DevOps | Spain, ES +2 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Spain-Remote/Solutions-Architect--DevOps_JR2018680?utm_source=zapply) |
 | **Thales** | Security engineer integration | Madrid Emilio Vargas, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://thales.wd3.myworkdayjobs.com/Careers/job/Madrid-Emilio-Vargas/Security-engineer-integration_R0347036-2?utm_source=zapply) |
@@ -124,7 +124,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Air Liquide** | Data Analyst Internship (M/F) | Spain | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/Data-Analyst-Internship--M-F-_R10101926?utm_source=zapply) |
+| **Air Liquide** | Data Analyst Internship (M/F) | Spain | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-MADRID/Data-Analyst-Internship--M-F-_R10101926?utm_source=zapply) |
 | **HP Inc** | Data Analytics & Automation Intern | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Data-Analytics---Automation-Intern_UNI4151-2?utm_source=zapply) |
 | **American Express** | Data Analyst - Regulatory Reporting | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018138?utm_source=zapply) |
 | **AstraZeneca** | Business analyst for Advanced Analytics & Data management | Spain - Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Spain---Barcelona/Business-Analyst---Data-Management-Lead_R-259410-1?utm_source=zapply) |
@@ -150,7 +150,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Santander** | AI Process Transformation Specialist | Boadilla del Monte, ES | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/AI-Process-Transformation-Specialist_Req1642058?utm_source=zapply) |
+| **Santander** | AI Process Transformation Specialist | Boadilla del Monte, ES | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/AI-Process-Transformation-Specialist_Req1642058?utm_source=zapply) |
 | **Celonis** | Associate Applied (AI) Value Engineer (France) - Orbit Program | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/7986212003?gh_jid=7986212003&utm_source=zapply) |
 | **Celonis** | Associate (AI) Solution Consultant (France) - Orbit Program | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8237073003?gh_jid=8237073003&utm_source=zapply) |
 | **Hitachi** | High Voltage Products Engineer (AI Applications) | Madrid Spain, ES +4 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Spain/AI-Context-Engineer_R0122133?utm_source=zapply) |
@@ -236,9 +236,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **TD Synnex** | Strategic Planner | Barcelona | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Strategic-Planner_R59029?utm_source=zapply) |
-| **PTC** | Business Development Representative - DACH | Barcelona | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Business-Development-Representative---DACH_JR113039?utm_source=zapply) |
-| **Santander** | Compliance Analyst | Boadilla del Monte, ES | 16m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Compliance-Analyst_Req1635070-1?utm_source=zapply) |
+| **TD Synnex** | Strategic Planner | Barcelona | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Strategic-Planner_R59029?utm_source=zapply) |
+| **PTC** | Business Development Representative - DACH | Barcelona | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Business-Development-Representative---DACH_JR113039?utm_source=zapply) |
+| **Santander** | Compliance Analyst | Boadilla del Monte, ES | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Compliance-Analyst_Req1635070-1?utm_source=zapply) |
 | **CrowdStrike** | Sales Excellence Elite Intern (Barcelona, ESP) | Spain - Barcelona, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Sales-Excellence-Elite-Intern--Remote--ESP-_R30658?utm_source=zapply) |
 | **Philips** | Clinical Application Specialist Ultrasound Iberia | Madrid, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Madrid/Clinical-Application-Specialist-Ultrasound-Iberia_593429-1?utm_source=zapply) |
 | **HP Inc** | EMEA GSS Digital Enablement Graduate | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/EMEA-GSS-Digital-Enablement-Graduate_3171795-2?utm_source=zapply) |
@@ -254,7 +254,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **HPE** | Enterprise Digital Sales Spain | Barcelona | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Barcelona-Barcelona-Spain/Enterprise-Digital-Sales-Spain_1217839-2?utm_source=zapply) |
 | **HPE** | HPE Networking Digital Sales Account Manager, Finnish Speaker | Barcelona | 5h | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Barcelona-Barcelona-Spain/HPE-Networking-Digital-Sales-Account-Manager--Finnish-Speaker_1217543?utm_source=zapply) |
 | **ClickHouse** | Enterprise Account Executive - Spain | Spain, ES | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/clickhouse/9ad96e23-63c7-464c-8006-f7d3aaeaaf83?utm_source=zapply) |
-| **Microsoft** | Data Center Technician | Madrid | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557054174?utm_source=zapply) |
+| **Microsoft** | Data Center Technician | Madrid | 16h | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557054174?utm_source=zapply) |
 | **Datadog** | Manager I, Engineering - Error Tracking | Madrid +1 more | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.datadoghq.com/detail/8497765/?gh_jid=8497765&utm_source=zapply) |
 | **Pure Storage** | Account Executive, Strategic Commercial Accounts (Retail & Consumer Goods) - Spain | Madrid | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/purestorage/jobs/8402141?utm_source=zapply) |
 | **PricewaterhouseCoopers** | TLS   Beca Laboral Sevilla 2027 | Sevilla, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Sevilla/TLS---Beca-Laboral-Sevilla-2026_741752WD?utm_source=zapply) |
