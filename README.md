@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spain%20Jobs-674-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
+  <img src="https://img.shields.io/badge/Spain%20Jobs-673-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-74-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
   <img src="https://img.shields.io/badge/Companies-117-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -235,11 +235,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Gilead Sciences** | Therapeutic Specialist | Spain - Madrid | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/Spain---Madrid/Therapeutic-Specialist_R0057245?utm_source=zapply) |
-| **CACI** | On-Site Logistics Representative | International - Spain, ES | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/International---Spain/On-Site-Logistics-Representative_336331?utm_source=zapply) |
-| **Amentum** | Engineer Systems 3 | Oconus-Spain, ES | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/Oconus-Spain/Engineer-Systems-3_R0178974?utm_source=zapply) |
-| **Amentum** | Engineer Systems 3 | Oconus-Spain, ES | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/Oconus-Spain/Engineer-Systems-3_R0178975?utm_source=zapply) |
-| **Johnson Controls** | Strategic Account Manager, Data Centres EMEA | Madrid-Madrid-Spain, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Madrid-Madrid-Spain/Strategic-Account-Manager--Data-Centres-EMEA_WD30288532?utm_source=zapply) |
+| **Johnson Controls** | Strategic Account Manager, Data Centres EMEA | Madrid-Madrid-Spain, ES | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Madrid-Madrid-Spain/Strategic-Account-Manager--Data-Centres-EMEA_WD30288532?utm_source=zapply) |
+| **Gilead Sciences** | Therapeutic Specialist | Spain - Madrid | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/Spain---Madrid/Therapeutic-Specialist_R0057245?utm_source=zapply) |
+| **CACI** | On-Site Logistics Representative | International - Spain, ES | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/International---Spain/On-Site-Logistics-Representative_336331?utm_source=zapply) |
+| **Amentum** | Engineer Systems 3 | Oconus-Spain, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/Oconus-Spain/Engineer-Systems-3_R0178974?utm_source=zapply) |
+| **Amentum** | Engineer Systems 3 | Oconus-Spain, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/Oconus-Spain/Engineer-Systems-3_R0178975?utm_source=zapply) |
 | **Johnson Controls** | Technical Sales Account Manager, Data Centres EMEA | Madrid-Madrid-Spain, ES | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Madrid-Madrid-Spain/Technical-Sales-Account-Manager--Data-Centres-EMEA_WD30288461-1?utm_source=zapply) |
 | **HP Inc** | Graduate Mechanical Engineer | Sant Cugat del Valles | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Electrical-Engineer_UNI4621-1?utm_source=zapply) |
 | **HP Inc** | Commercial Inside Account Executive – German Speaking | Sant Cugat del Valles | 7h | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Commercial-Inside-Account-Executive---German-Speaking_3168602-1?utm_source=zapply) |
@@ -421,7 +421,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 674 current opportunities from 117 companies**
+**🎯 673 current opportunities from 117 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
