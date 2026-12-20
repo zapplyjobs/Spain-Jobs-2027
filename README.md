@@ -16,9 +16,9 @@
 <p align="center">🚀 Jobs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spain%20Jobs-672-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
+  <img src="https://img.shields.io/badge/Spain%20Jobs-674-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-76-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
-  <img src="https://img.shields.io/badge/Companies-116-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
+  <img src="https://img.shields.io/badge/Companies-117-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
 
@@ -240,15 +240,15 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Gilead Sciences** | Therapeutic Specialist | Spain - Madrid | 36m | [<img src="images/apply.png" width="100" alt="Apply">](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/Spain---Madrid/Therapeutic-Specialist_R0057245?utm_source=zapply) |
-| **Johnson Controls** | Strategic Account Manager, Data Centres EMEA | Madrid-Madrid-Spain, ES | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Madrid-Madrid-Spain/Strategic-Account-Manager--Data-Centres-EMEA_WD30288532?utm_source=zapply) |
-| **CACI** | On-Site Logistics Representative | International - Spain, ES | 48m | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/International---Spain/On-Site-Logistics-Representative_336331?utm_source=zapply) |
+| **Johnson Controls** | Strategic Account Manager, Data Centres EMEA | Madrid-Madrid-Spain, ES | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Madrid-Madrid-Spain/Strategic-Account-Manager--Data-Centres-EMEA_WD30288532?utm_source=zapply) |
+| **CACI** | On-Site Logistics Representative | International - Spain, ES | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://caci.wd1.myworkdayjobs.com/External/job/International---Spain/On-Site-Logistics-Representative_336331?utm_source=zapply) |
+| **Gilead Sciences** | Therapeutic Specialist | Spain - Madrid | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://gilead.wd1.myworkdayjobs.com/gileadcareers/job/Spain---Madrid/Therapeutic-Specialist_R0057245?utm_source=zapply) |
 | **Amentum** | Engineer Systems 3 | Oconus-Spain, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/Oconus-Spain/Engineer-Systems-3_R0178974?utm_source=zapply) |
 | **Amentum** | Engineer Systems 3 | Oconus-Spain, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/Oconus-Spain/Engineer-Systems-3_R0178975?utm_source=zapply) |
 | **Johnson Controls** | Technical Sales Account Manager, Data Centres EMEA | Madrid-Madrid-Spain, ES | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Madrid-Madrid-Spain/Technical-Sales-Account-Manager--Data-Centres-EMEA_WD30288461-1?utm_source=zapply) |
-| **GE Vernova** | Installation Engineer | Barcelona, ES | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Installation-Engineer_R5055354-2?utm_source=zapply) |
-| **GE Vernova** | Installation Engineer | Barcelona, ES | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Installation-Engineer_R5055356-1?utm_source=zapply) |
-| **GE Vernova** | Cost Modeling Intern | Madrid, ES | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Madrid/Cost-Modeling-Intern_R5062173?utm_source=zapply) |
+| **GE Vernova** | Installation Engineer | Barcelona, ES | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Installation-Engineer_R5055354-2?utm_source=zapply) |
+| **GE Vernova** | Installation Engineer | Barcelona, ES | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Installation-Engineer_R5055356-1?utm_source=zapply) |
+| **GE Vernova** | Cost Modeling Intern | Madrid, ES | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Madrid/Cost-Modeling-Intern_R5062173?utm_source=zapply) |
 | **ABB** | HSE Specialist (Ring Motors Factory) | Trapagaran | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Trapagaran-Bizkaia-Spain/HSE-Specialist--Ring-Motors-Factory-_JR00052807?utm_source=zapply) |
 | **Cigna** | Agile Product Manager - Cigna Healthcare | ESP Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/ESP-Madrid---39-hours/Agile-Product-Manager---Cigna-Healthcare_26014725?utm_source=zapply) |
 | **Elanco** | Poultry Technical Consultant | ES - Madrid, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://elanco.wd5.myworkdayjobs.com/External_Career/job/ES---Madrid/Poultry-Technical-Consultant_R0028395-2?utm_source=zapply) |
@@ -426,7 +426,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 672 current opportunities from 116 companies**
+**🎯 674 current opportunities from 117 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
