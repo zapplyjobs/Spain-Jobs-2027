@@ -16,8 +16,8 @@
 <p align="center">🚀 Jobs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spain%20Jobs-682-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
-  <img src="https://img.shields.io/badge/Operations%20%26%20Support-73-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
+  <img src="https://img.shields.io/badge/Spain%20Jobs-683-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
+  <img src="https://img.shields.io/badge/Operations%20%26%20Support-75-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
   <img src="https://img.shields.io/badge/Companies-124-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Medtronic** | Business Developer Surgical Robotics | Madrid | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Madrid-Madrid-Spain/Business-Developer-Surgical-Robotics_R83197-1?utm_source=zapply) |
+| **Medtronic** | Business Developer Surgical Robotics | Madrid | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Madrid-Madrid-Spain/Business-Developer-Surgical-Robotics_R83197-1?utm_source=zapply) |
 | **HP Inc** | R&D Software Engineer | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/R-D-Software-Engineer_3171578-1?utm_source=zapply) |
 | **Sopra Steria** | Analista Programador/a Natural | València, ES | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168713264?utm_source=zapply) |
 | **Lyft** | Backend Engineer (m/f/d) | Barcelona | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8996937002?gh_jid=8996937002&utm_source=zapply) |
@@ -75,7 +75,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Thales** | Security engineer integration | Madrid Emilio Vargas, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://thales.wd3.myworkdayjobs.com/Careers/job/Madrid-Emilio-Vargas/Security-engineer-integration_R0347036-2?utm_source=zapply) |
 | **Elastic** | Software Engineer II - Kibana Platform Security | Spain | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.elastic.co/jobs?gh_jid=8493938&gh_jid=8493938&utm_source=zapply) |
 | **Elastic** | Backend Software Engineer - Response Ops (Application Experience) | Spain | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.elastic.co/jobs?gh_jid=8493942&gh_jid=8493942&utm_source=zapply) |
-| **TD Synnex** | Business Development Manager Google Cloud | Alcobendas Spain, ES +1 more | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Alcobendas-Spain/Business-Development-Manager-Google-Cloud_R59010?utm_source=zapply) |
+| **TD Synnex** | Business Development Manager Google Cloud | Alcobendas Spain, ES +1 more | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Alcobendas-Spain/Business-Development-Manager-Google-Cloud_R59010?utm_source=zapply) |
 | **Santander** | Global Business Information Security Officer (BISO) – Customer Interactions Platform | Madrid, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madrid/Global-Business-Information-Security-Officer--BISO----Customer-Interactions-Platform_Req1642745?utm_source=zapply) |
 | **Fortinet** | Systems Engineer - Territory South, Spain (Málaga) | Sevilla | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25449?utm_source=zapply) |
 | **Santander** | Cybersecurity Risk Specialist | Boadilla del Monte, ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Cybersecurity-Risk-Specialist_Req1642269-1?utm_source=zapply) |
@@ -180,10 +180,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Anton Paar** | Field Service Engineer (f/m/x) | Barcelona, ES | 35m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AntonPaar1/744000168732129?utm_source=zapply) |
+| **Anton Paar** | Field Service Engineer (f/m/x) | Barcelona, ES | 46m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AntonPaar1/744000168732129?utm_source=zapply) |
 | **Sopra Steria** | Analista Técnico/a Funcional | Madrid, ES | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168703029?utm_source=zapply) |
+| **American Express** | Merchant Support Specialist – English & Spanish speaker | Madrid | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017635?utm_source=zapply) |
+| **American Express** | Merchant Support Specialist – English & Swedish speaker | Madrid | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017637?utm_source=zapply) |
 | **American Express** | Merchant Support Specialist – German & English speaker | Madrid | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017640?utm_source=zapply) |
-| **American Express** | Customer Care Professional French speaker, Global Merchant Operations (GMO) | Madrid | 12h | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018054?utm_source=zapply) |
 | **Bureau Veritas** | Merida Técnicoa PRL Badajoz | Spain | First seen 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Merida-T%C3%A9cnicoa-PRL-Badajoz/1468799033/?utm_source=zapply) |
 | **Bureau Veritas** | Zaragoza Técnicoa de Proyecto | Spain | First seen 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Zaragoza-T%C3%A9cnicoa-de-Proyecto/1468797033/?utm_source=zapply) |
 | **Intuitive** | Field Service Engineer | València, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Intuitive/744000168466409?utm_source=zapply) |
@@ -246,14 +247,14 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Thermo Fisher Scientific** | CRA Trainee | Madrid | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Madrid-Spain/CRA-Trainee_R-01373956?utm_source=zapply) |
-| **Santander** | CIB Legal Markets | Boadilla del Monte, ES | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/CIB-Legal-Markets-ED_Req1566497-1?utm_source=zapply) |
-| **Hitachi** | Quality Specialist | Madrid | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Spain/Quality-Specialist_R0154306-1?utm_source=zapply) |
-| **Nissan** | Energy Efficiency & Sustainability Engineer, Graduate Trainee | Cantabria, ES | 21m | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Cantabria/Environmental---Sustainability-Engineering--Graduate-Trainee_R00213378-1?utm_source=zapply) |
-| **Johnson Controls** | Electricista Industrial | Sant Boi-Barcelona-Spain, ES | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Sant-Boi-Barcelona-Spain/Electricista-Industrial_WD30288348?utm_source=zapply) |
-| **GE Healthcare** | Clinical Education Specialist MI-CT Iberia | Madrid, ES +6 more | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Madrid/Clinical-Education-Specialist-MI-CT-Iberia_R4051473-1?utm_source=zapply) |
-| **Cigna** | Business Communications Manager | Madrid | 32m | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Madrid-Spain/Business-Communications-Manager_26015363-1?utm_source=zapply) |
-| **Sopra Steria** | API Platform Engineer (Apigee) | Alacant, ES | 53m | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168728889?utm_source=zapply) |
+| **Santander** | CIB Legal Markets | Boadilla del Monte, ES | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/CIB-Legal-Markets-ED_Req1566497-1?utm_source=zapply) |
+| **GE Healthcare** | Clinical Education Specialist MI-CT Iberia | Madrid, ES +6 more | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Madrid/Clinical-Education-Specialist-MI-CT-Iberia_R4051473-1?utm_source=zapply) |
+| **Thermo Fisher Scientific** | CRA Trainee | Madrid | 23m | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Madrid-Spain/CRA-Trainee_R-01373956?utm_source=zapply) |
+| **Hitachi** | Quality Specialist | Madrid | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Spain/Quality-Specialist_R0154306-1?utm_source=zapply) |
+| **Nissan** | Energy Efficiency & Sustainability Engineer, Graduate Trainee | Cantabria, ES | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Cantabria/Environmental---Sustainability-Engineering--Graduate-Trainee_R00213378-1?utm_source=zapply) |
+| **Johnson Controls** | Electricista Industrial | Sant Boi-Barcelona-Spain, ES | 34m | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Sant-Boi-Barcelona-Spain/Electricista-Industrial_WD30288348?utm_source=zapply) |
+| **Cigna** | Business Communications Manager | Madrid | 44m | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Madrid-Spain/Business-Communications-Manager_26015363-1?utm_source=zapply) |
+| **Sopra Steria** | API Platform Engineer (Apigee) | Alacant, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168728889?utm_source=zapply) |
 | **CrowdStrike** | Technical Account Management Intern (Barcelona, ESP) | Spain - Barcelona, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Technical-Account-Management-Intern--Barcelona--ESP-_R31286?utm_source=zapply) |
 | **HP Inc** | Junior Financial Analyst | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Junior-Financial-Analyst_3161368-1?utm_source=zapply) |
 | **HP Inc** | Global Industrial HP SitePrint Segment Manager – Manufacturing, Warehousing & Intralogistics | Sant Cugat del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Global-Industrial-HP-SitePrint-Segment-Manager---Manufacturing--Warehousing---Intralogistics_3169709?utm_source=zapply) |
@@ -273,7 +274,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Lyft** | Recruiting Coordinator (m/f/d) | Barcelona | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002&utm_source=zapply) |
 | **Hudl** | Solutions Consultant I | Barcelona | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8493210?utm_source=zapply) |
 | **Red Bull** | Striker (Gestor Punto Venta) -  Mallorca | Palma, ES | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000168545845?utm_source=zapply) |
-| **Red Bull** | Striker Lugo (Gestor Punto Venta) - TEMPORAL 1 año | Lugo, ES | 21h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000168546919?utm_source=zapply) |
+| **Red Bull** | Striker Lugo (Gestor Punto Venta) - TEMPORAL 1 año | Lugo, ES | 22h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000168546919?utm_source=zapply) |
 | **GE Vernova** | Engineer - Mechanical Component | Barcelona, ES +1 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Engineer---Mechanical-Component_R5057689-2?utm_source=zapply) |
 | **AbbVie** | Delegado Especialista de Ventas Dermatología | A Coruña, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017580916?utm_source=zapply) |
 | **KION Group** | Backoffice Parts Warehouse | A Coruña | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/A-Corua-Spain/Backoffice-Parts-Warehouse_JR-0100561-1?utm_source=zapply) |
@@ -323,6 +324,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **GitLab** | Solutions Architect - ESP | Spain | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/gitlab/jobs/8992216002?utm_source=zapply) |
 | **Perk (ex-TravelPerk)** | Enterprise Sales Associate - UKI | Barcelona, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Perk/ea314e17-041c-4ff7-995b-68e9a376b89e?utm_source=zapply) |
 | **Celonis** | Accounts Payable Analyst | Madrid | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8234226003?gh_jid=8234226003&utm_source=zapply) |
+| **Elanco** | Poultry Technical Consultant | ES - Madrid, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://elanco.wd5.myworkdayjobs.com/External_Career/job/ES---Madrid/Poultry-Technical-Consultant_R0028395-2?utm_source=zapply) |
 | **GE Vernova** | Installation Engineer | Barcelona, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Installation-Engineer_R5055354-2?utm_source=zapply) |
 | **GE Vernova** | Installation Engineer | Barcelona, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Installation-Engineer_R5055356-1?utm_source=zapply) |
 | **Eurofins** | Analista Microbiología - Sección Medical Devices Testing | Esplugues de Llobregat, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Eurofins/744000167869809?utm_source=zapply) |
@@ -333,7 +335,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Agilent Technologies** | EMEA Marketing Communications & Content Intern (12-month internship, July 2027) | Spain-Barcelona, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-Marketing-Communications---Content-Intern--12-month-internship-_4041459?utm_source=zapply) |
 | **CrowdStrike** | Corporate Account Executive, Benelux | Spain - Barcelona, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Corporate-Account-Executive--Benelux_R31101?utm_source=zapply) |
 | **CrowdStrike** | Corporate Account Executive, Nordics | Spain - Barcelona, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Barcelona/Corporate-Account-Executive--Nordics_R31102?utm_source=zapply) |
-| **Elanco** | Poultry Technical Consultant | ES - Madrid, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://elanco.wd5.myworkdayjobs.com/External_Career/job/ES---Madrid/Poultry-Technical-Consultant_R0028395-2?utm_source=zapply) |
 | **Wabtec** | Operario inyección | Soria, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Wabtec/3743990017529086?utm_source=zapply) |
 | **Carrier Global** | Mecánico Frigorista | ESP3542: CL Pintor Tapiró | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://carrier.wd5.myworkdayjobs.com/jobs/job/ESP3542-CL-Pintor-Tapir-Barcelona-08028-B-Spain/Mecnico-Frigorista_30224784?utm_source=zapply) |
 | **HP Inc** | Graduate Software Robotics Engineer | Sant Cugat del Valles | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Software-Robotics-Engineer_UNI2670?utm_source=zapply) |
@@ -342,10 +343,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Boston Scientific** | ExpertCare Solutions Specialist, Southern Cluster | Madrid +1 more | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814165720?utm_source=zapply) |
 | **Ford Motor Company** | Material Flow & Pack Engineer | Valencia | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75975?utm_source=zapply) |
 | **Microsoft** | Data Center Technician | Madrid | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://apply.careers.microsoft.com/careers/job/1970393557054174?utm_source=zapply) |
-| **Abbott** | Junior Field Technical Engineer - NMD - Madrid - Sur - TEMPORAL | Spain - Madrid, ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/Junior-Field-Technical-Engineer---NMD---Madrid---Sur---TEMPORAL_31169347-1?utm_source=zapply) |
+| **Elanco** | Sales Representative – Pet Health, Andalucía (preferentemente Málaga,Córdoba) | ES - Madrid, ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://elanco.wd5.myworkdayjobs.com/External_Career/job/ES---Madrid/Sales-Representative---Pet-Health--Andaluca--preferentemente-Mlaga-Crdoba--_R0028214-1?utm_source=zapply) |
 | **Dexcom** | Manager Employee and Labor Relations | Barcelona | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Barcelona-Spain/Manager-Employee-and-Labor-Relations_JR122426-1?utm_source=zapply) |
+| **Abbott** | Junior Field Technical Engineer - NMD - Madrid - Sur - TEMPORAL | Spain - Madrid, ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/Junior-Field-Technical-Engineer---NMD---Madrid---Sur---TEMPORAL_31169347-1?utm_source=zapply) |
 | **ABB** | Sales Specialist - Force Measurement | Madrid Madrid Spain, ES +2 more | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Madrid-Madrid-Spain/Sales-Specialist---Force-Measurement_JR00047560?utm_source=zapply) |
-| **Bristol Myers Squibb** | Beca -  Business Transformation & Capabilities | Madrid, ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Madrid/Beca----Business-Transformation---Capabilities_R1609680?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -432,7 +433,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 682 current opportunities from 124 companies**
+**🎯 683 current opportunities from 124 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
