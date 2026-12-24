@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spain%20Jobs-701-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
+  <img src="https://img.shields.io/badge/Spain%20Jobs-700-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-78-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
   <img src="https://img.shields.io/badge/Companies-125-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -65,12 +65,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Fortinet** | Systems Engineer, Territory Center (Madrid) - Spain | Madrid | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25521?utm_source=zapply) |
+| **Fortinet** | Systems Engineer, Territory Center (Madrid) - Spain | Madrid | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25521?utm_source=zapply) |
+| **Medtronic** | Business Developer Surgical Robotics | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Madrid-Madrid-Spain/Business-Developer-Surgical-Robotics_R83197-1?utm_source=zapply) |
 | **HP Inc** | R&D Software Engineer | Sant Cugat del Valles | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/R-D-Software-Engineer_3171578-1?utm_source=zapply) |
 | **Aveva** | Security Assurance Business Partner | Manoteras Spain, ES +2 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://aveva.wd3.myworkdayjobs.com/AVEVA_careers/job/Manoteras-Spain/Security-Assurance-Business-Partner_R016295?utm_source=zapply) |
 | **Sopra Steria** | FullStack Developer Junior | Valencia, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168777015?utm_source=zapply) |
 | **Thales** | Site Security Officer | Madrid, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://thales.wd3.myworkdayjobs.com/Careers/job/Madrid/Site-Security-Officer_R0348041-1?utm_source=zapply) |
-| **Medtronic** | Business Developer Surgical Robotics | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Madrid-Madrid-Spain/Business-Developer-Surgical-Robotics_R83197-1?utm_source=zapply) |
 | **Sopra Steria** | Analista Programador/a Natural | València, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168713264?utm_source=zapply) |
 | **Thomson Reuters** | Cloud Media Solutions Engineer | Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Spain-Barcelona/Cloud-Media-Solutions-Engineer_JREQ203120?utm_source=zapply) |
 | **AstraZeneca** | CloudOps Engineer - Evinova | Spain - Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Spain---Barcelona/CloudOps-Engineer---Evinova_R-262129-1?utm_source=zapply) |
@@ -274,7 +274,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Schweitzer Engineering Laboratories** | Project Engineer II - Protection | Spain - Madrid, ES | First seen 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://selinc.wd1.myworkdayjobs.com/SEL/job/Spain---Madrid/Project-Engineer-II---Protection_2026-23354?utm_source=zapply) |
 | **Bureau Veritas** | Zaragoza Jefea de Obra Control de costes | Spain | First seen 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Zaragoza-Jefea-de-Obra-Control-de-costes/1376619133/?utm_source=zapply) |
 | **Bureau Veritas** | Zaragoza Cost controller Jefea de Obra | Spain | First seen 10h | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Zaragoza-Cost-controller-Jefea-de-Obra/1365772033/?utm_source=zapply) |
-| **Honeywell** | Technical Solutions Consultant - Process Automation - BESS and POWER m/f/d/ | Madrid | 18h | [<img src="images/apply.png" width="100" alt="Apply">](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159654?utm_source=zapply) |
+| **Honeywell** | Technical Solutions Consultant - Process Automation - BESS and POWER m/f/d/ | Madrid | 19h | [<img src="images/apply.png" width="100" alt="Apply">](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159654?utm_source=zapply) |
 | **HP Inc** | Inside Sales Consultant ACS - Collaboration Spain | Sant Cugat del Valles | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Inside-Sales-Consultant-ACS---Collaboration-Spain_JET0010-1?utm_source=zapply) |
 | **GE Healthcare** | Clinical Education Specialist MI-CT Iberia | Madrid, ES +6 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Madrid/Clinical-Education-Specialist-MI-CT-Iberia_R4051473-1?utm_source=zapply) |
 | **Cigna** | Business Communications Manager | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Madrid-Spain/Business-Communications-Manager_26015363-1?utm_source=zapply) |
@@ -450,7 +450,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 701 current opportunities from 125 companies**
+**🎯 700 current opportunities from 125 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
