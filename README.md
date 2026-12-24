@@ -162,7 +162,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Boston Scientific** | Forward Deployed Engineer, AI & Automation - EMEA Urology | Madrid | 20h | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814241412?utm_source=zapply) |
-| **Celonis** | Associate Applied (AI) Value Engineer (Nordics) - Orbit Program | Madrid | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/7627660003?gh_jid=7627660003&utm_source=zapply) |
+| **Celonis** | Associate Applied (AI) Value Engineer (Nordics) - Orbit Program | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/7627660003?gh_jid=7627660003&utm_source=zapply) |
 | **Entrust** | AI Infrastructure Engineer - 12month FTC | Spain - Barcelona, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/Spain---Barcelona/AI-Infrastructure-Engineer---12month-FTC_R004566?utm_source=zapply) |
 | **Santander** | Program Manager AI Generated Content | Madrid, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madrid/Program-Manager-AI-Generated-Content_Req1642855?utm_source=zapply) |
 | **HP Inc** | ML/AI Engineer | Sant Cugat del Valles | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/AI-Lab---Junior-Machine-Learning-Engineer_3151000-2?utm_source=zapply) |
@@ -262,8 +262,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Santander** | Legal Job Analyst | Madrid, ES | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madrid/Legal-Job-Analyst-_Req1643144?utm_source=zapply) |
-| **HP Inc** | Presales Workstation Technologist - Advanced Compute Solutions | Sant Cugat del Valles | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Presales-Workstation-Technologist---Advanced-Compute-Solutions_3171540-1?utm_source=zapply) |
+| **Santander** | Legal Job Analyst | Madrid, ES | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madrid/Legal-Job-Analyst-_Req1643144?utm_source=zapply) |
+| **HP Inc** | Presales Workstation Technologist - Advanced Compute Solutions | Sant Cugat del Valles | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Presales-Workstation-Technologist---Advanced-Compute-Solutions_3171540-1?utm_source=zapply) |
 | **Sopra Steria** | Consultor/a SAP FICO con inglés alto C1 | Madrid, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168891335?utm_source=zapply) |
 | **Sopra Steria** | Data Engineer SAS Base | Madrid, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168891859?utm_source=zapply) |
 | **Sopra Steria** | Analista Funcional IT Banca | Madrid, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168890922?utm_source=zapply) |
