@@ -160,7 +160,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Boston Scientific** | Forward Deployed Engineer, AI & Automation - EMEA Urology | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814241412?utm_source=zapply) |
-| **Celonis** | Associate Applied (AI) Value Engineer (Nordics) - Orbit Program | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/7627660003?gh_jid=7627660003&utm_source=zapply) |
+| **Celonis** | Associate Applied (AI) Value Engineer (Nordics) - Orbit Program | Madrid | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/7627660003?gh_jid=7627660003&utm_source=zapply) |
 | **Santander** | Program Manager AI Generated Content | Madrid, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madrid/Program-Manager-AI-Generated-Content_Req1642855?utm_source=zapply) |
 | **Entrust** | AI Infrastructure Engineer - 12month FTC | Spain - Barcelona, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/Spain---Barcelona/AI-Infrastructure-Engineer---12month-FTC_R004566?utm_source=zapply) |
 | **HP Inc** | ML/AI Engineer | Sant Cugat del Valles | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/AI-Lab---Junior-Machine-Learning-Engineer_3151000-2?utm_source=zapply) |
