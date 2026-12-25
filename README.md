@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spain%20Jobs-634-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
+  <img src="https://img.shields.io/badge/Spain%20Jobs-633-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-65-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
   <img src="https://img.shields.io/badge/Companies-120-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -297,12 +297,12 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Bureau Veritas** | Merida Coordinadora de Seguridad y Salud 1 | Spain | First seen 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Merida-Coordinadora-de-Seguridad-y-Salud-1/1468798433/?utm_source=zapply) |
 | **Johnson Controls** | Vigilante de Seguridad (Centro de Control) | Las Rozas-Madrid-Spain, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Las-Rozas-Madrid-Spain/Vigilante-de-Seguridad--Centro-de-Control-_WD30288655?utm_source=zapply) |
 | **AbbVie** | Brand Manager Oncohematology | Madrid, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017587146?utm_source=zapply) |
+| **AIG** | Broker Service Desk Officer (French speaker) | Madrid, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://aig.wd1.myworkdayjobs.com/AIG/job/Madrid/Broker-Service-Desk-Officer--French-speaker-_JR2602906-1?utm_source=zapply) |
 | **AstraZeneca** | Stratgic Scientific Advisor Breast Cancer | Spain - Madrid, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Spain---Madrid/Stratgic-Scientific-Advisor-Breast-Cancer-Small-Molecules_R-267187?utm_source=zapply) |
 | **AstraZeneca** | Business Account Specialist - Madrid y Castilla de León | Spain - Field-Other | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Spain---Field-Other/Business-Account-Specialist---Madrid-y-Castilla-de-Len_R-267067?utm_source=zapply) |
 | **Air Liquide** | MEDICO/A C4C | Spain | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-DERIO/MEDICO-A-C4C_R10107833?utm_source=zapply) |
 | **Air Liquide** | MEDICO/A C4C | Spain | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-DERIO/MEDICO-A-C4C_R10107832?utm_source=zapply) |
 | **Air Liquide** | MEDICO/A C4C | Spain | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-DERIO/MEDICO-A-C4C_R10107831?utm_source=zapply) |
-| **AIG** | Broker Service Desk Officer (French speaker) | Madrid, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://aig.wd1.myworkdayjobs.com/AIG/job/Madrid/Broker-Service-Desk-Officer--French-speaker-_JR2602906-1?utm_source=zapply) |
 | **ClickHouse** | Solutions Architect - Spain | Spain, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/clickhouse/3a812755-7b40-4d59-a5ce-7e8488708296?utm_source=zapply) |
 | **Lyft** | Recruiting Coordinator (m/f/d) | Barcelona | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002&utm_source=zapply) |
 | **Hudl** | Solutions Consultant I | Barcelona | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8493210?utm_source=zapply) |
@@ -326,9 +326,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **WPP Media** | Data Engineer | Madrid | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/wppmedia/jobs/5506817008?utm_source=zapply) |
 | **WPP Media** | Programmatic Manager | Madrid | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/wppmedia/jobs/5517469008?utm_source=zapply) |
 | **WPP Media** | Data & BI Solutions Specialist | Madrid | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/wppmedia/jobs/5506513008?utm_source=zapply) |
+| **Workday Inc** | Account Executive Large Enterprise | Spain | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Spain-Madrid/Account-Executive-Large-Enterprise_JR-0112757?utm_source=zapply) |
 | **Cigna** | IOH Client Manager SMO - Cigna Healthcare | Madrid Spain, ES +1 more | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Madrid-Spain/IOH-Client-Manager-SMO---Cigna-Healthcare_26015064?utm_source=zapply) |
 | **Cigna** | Agile Product Manager - Cigna Healthcare | ESP Madrid | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/ESP-Madrid---39-hours/Agile-Product-Manager---Cigna-Healthcare_26014725?utm_source=zapply) |
-| **Workday Inc** | Account Executive Large Enterprise | Spain | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Spain-Madrid/Account-Executive-Large-Enterprise_JR-0112757?utm_source=zapply) |
 | **Wolters Kluwer** | Product Owner (Tax) | ESP Barcelona, ES +1 more | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://wk.wd3.myworkdayjobs.com/External/job/ESP---Barcelona/Product-Owner--Tax-_R0061584?utm_source=zapply) |
 | **Bristol Myers Squibb** | Therapeutic Area Specialist Neurology -  Comunidad Valenciana y Jaen | Field - Spain - ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Field---Spain---ES/Therapeutic-Area-Specialist-Neurology----Comunidad-Valenciana-y-Jaen_R1609768?utm_source=zapply) |
 | **Magna** | Group Logistics Manager | Almussafes ES, ES +1 more | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/Almussafes-ES/Group-Logistics-Manager_R00274253?utm_source=zapply) |
@@ -348,9 +348,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Thermo Fisher Scientific** | Technical Sales Specialist for Cell Culture | Spain Spain, ES +2 more | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Spain-Spain/Technical-Sales-Specialist-for-Cell-Culture_R-01378564?utm_source=zapply) |
 | **GitLab** | Solutions Architect - ESP | Spain | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/gitlab/jobs/8992216002?utm_source=zapply) |
 | **Perk (ex-TravelPerk)** | Enterprise Sales Associate - UKI | Barcelona, ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.ashbyhq.com/Perk/ea314e17-041c-4ff7-995b-68e9a376b89e?utm_source=zapply) |
+| **Carrier Global** | Mecánico Frigorista | ESP3542: CL Pintor Tapiró | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://carrier.wd5.myworkdayjobs.com/jobs/job/ESP3542-CL-Pintor-Tapir-Barcelona-08028-B-Spain/Mecnico-Frigorista_30224784?utm_source=zapply) |
 | **PTC** | Partner Success Manager | Barcelona | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Partner-Success-Manager_JR113278?utm_source=zapply) |
 | **Elanco** | Poultry Technical Consultant | ES - Madrid, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://elanco.wd5.myworkdayjobs.com/External_Career/job/ES---Madrid/Poultry-Technical-Consultant_R0028395-2?utm_source=zapply) |
-| **Celonis** | Accounts Payable Analyst | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/8234226003?gh_jid=8234226003&utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -437,7 +437,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 634 current opportunities from 120 companies**
+**🎯 633 current opportunities from 120 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
