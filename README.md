@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spain%20Jobs-443-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
+  <img src="https://img.shields.io/badge/Spain%20Jobs-442-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-51-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
   <img src="https://img.shields.io/badge/Companies-109-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -77,7 +77,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Thomson Reuters** | Cloud Media Solutions Engineer | Barcelona, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Spain-Barcelona/Cloud-Media-Solutions-Engineer_JREQ203120?utm_source=zapply) |
 | **Avnet** | Process Mining Developer | Madrid | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://avnet.wd1.myworkdayjobs.com/external/job/Madrid-Spain/Process-Mining-Developer_JR-022808?utm_source=zapply) |
 | **Santander** | FullStack Developer (Angular/React/Java) | Boadilla del Monte, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/FullStack-Developer--Angular-React-Java-_Req1642930?utm_source=zapply) |
-| **HPE** | Hybrid Cloud Pre Sales Architect | Barcelona | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Barcelona-Barcelona-Spain/Hybrid-Cloud-Pre-Sales-Architect_1215443?utm_source=zapply) |
 | **Santander** | Global Business Information Security Officer (BISO) – Customer Interactions Platform | Madrid, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madrid/Global-Business-Information-Security-Officer--BISO----Customer-Interactions-Platform_Req1642745?utm_source=zapply) |
 | **Thales** | Security engineer integration | Madrid Emilio Vargas, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://thales.wd3.myworkdayjobs.com/Careers/job/Madrid-Emilio-Vargas/Security-engineer-integration_R0347036-2?utm_source=zapply) |
 | **Elastic** | Software Engineer II - Kibana Platform Security | Spain | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.elastic.co/jobs?gh_jid=8493938&gh_jid=8493938&utm_source=zapply) |
@@ -281,8 +280,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **AbbVie** | Delegado Especialista de Ventas Dermatología | A Coruña, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017580916?utm_source=zapply) |
 | **AstraZeneca** | Primary Care Specialist - Cáceres | Spain - Field-Other | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Spain---Field-Other/Primary-Care-Specialist---Cceres_R-267069-1?utm_source=zapply) |
 | **AbbVie** | Medical Advisor Allergan Aesthetics | Madrid, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/AbbVie/3743990017578156?utm_source=zapply) |
-| **Wolters Kluwer** | Product Owner (Tax) | ESP Barcelona, ES +1 more | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://wk.wd3.myworkdayjobs.com/External/job/ESP---Barcelona/Product-Owner--Tax-_R0061584?utm_source=zapply) |
 | **Workday Inc** | Account Executive Large Enterprise | Spain | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://workday.wd5.myworkdayjobs.com/Workday/job/Spain-Madrid/Account-Executive-Large-Enterprise_JR-0112757?utm_source=zapply) |
+| **Wolters Kluwer** | Product Owner (Tax) | ESP Barcelona, ES +1 more | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://wk.wd3.myworkdayjobs.com/External/job/ESP---Barcelona/Product-Owner--Tax-_R0061584?utm_source=zapply) |
 | **Cigna** | IOH Client Manager SMO - Cigna Healthcare | Madrid Spain, ES +1 more | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Madrid-Spain/IOH-Client-Manager-SMO---Cigna-Healthcare_26015064?utm_source=zapply) |
 | **Cigna** | Agile Product Manager - Cigna Healthcare | ESP Madrid | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/ESP-Madrid---39-hours/Agile-Product-Manager---Cigna-Healthcare_26014725?utm_source=zapply) |
 | **Magna** | Group Logistics Manager | Almussafes ES, ES +1 more | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://magna.wd3.myworkdayjobs.com/Magna/job/Almussafes-ES/Group-Logistics-Manager_R00274253?utm_source=zapply) |
@@ -400,7 +399,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 443 current opportunities from 109 companies**
+**🎯 442 current opportunities from 109 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
