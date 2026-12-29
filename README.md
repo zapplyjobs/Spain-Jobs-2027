@@ -156,9 +156,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **KION Group** | Field Service Engineer | Gavà | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Field-Service-Engineer_JR-0100090?utm_source=zapply) |
-| **KION Group** | Field Service Engineer | Gavà | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Field-Service-Engineer_JR-0100067?utm_source=zapply) |
-| **KION Group** | Field Service Engineer | Coslada | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Coslada-Madrid-Spain/Field-Service-Engineer_JR-0099892?utm_source=zapply) |
+| **KION Group** | Field Service Engineer | Gavà | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Field-Service-Engineer_JR-0100090?utm_source=zapply) |
+| **KION Group** | Field Service Engineer | Gavà | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Field-Service-Engineer_JR-0100067?utm_source=zapply) |
+| **KION Group** | Field Service Engineer | Coslada | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Coslada-Madrid-Spain/Field-Service-Engineer_JR-0099892?utm_source=zapply) |
 | **Sopra Steria** | Analista Técnico/a IT Banca | Madrid, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000168890939?utm_source=zapply) |
 | **HP Inc** | Business and Product Operations Graduate | Sant Cugat del Valles | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Business-and-Product-Operations-Graduate_UNI4625-1?utm_source=zapply) |
 | **Santander** | IT Operations & Service Governance Management - Openbank | Boadilla del Monte, ES | 5d | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/IT-Operations---Service-Governance-Management---Openbank_Req1643646?utm_source=zapply) |
@@ -204,8 +204,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Bureau Veritas** | Cordoba Coordinadora de Seguridad y Salud Córdoba | Spain | First seen 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Cordoba-Coordinadora-de-Seguridad-y-Salud-C%C3%B3rdoba/1469564333/?utm_source=zapply) |
-| **KION Group** | Service Coordinator | Gavà | 55m | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Service-Coordinator_JR-0100606?utm_source=zapply) |
+| **Bureau Veritas** | Cordoba Coordinadora de Seguridad y Salud Córdoba | Spain | First seen 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Cordoba-Coordinadora-de-Seguridad-y-Salud-C%C3%B3rdoba/1469564333/?utm_source=zapply) |
+| **KION Group** | Service Coordinator | Gavà | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Service-Coordinator_JR-0100606?utm_source=zapply) |
 | **Thermo Fisher Scientific** | Field Application Specialist – Laboratory Automation | Not specified | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Remote-Spain/Field-Application-Specialist---Laboratory-Automation_R-01379563?utm_source=zapply) |
 | **Stryker** | Sales Associate | Santander | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Santander-Spain/Sales-Associate_R580073?utm_source=zapply) |
 | **Merck & Co.** | Especialista en Revisión de Calidad de Producto | ESP - Salamanca - Salamanca, ES | 4h | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ESP---Salamanca---Salamanca-El-Montalvo-Parc39/Especialista-en-Revisin-de-Calidad-de-Producto_R431795-1?utm_source=zapply) |
