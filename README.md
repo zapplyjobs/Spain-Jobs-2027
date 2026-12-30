@@ -125,7 +125,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **TD Synnex** | Microsoft 365 Engineer – AI, Copilot & Power Platform | Barcelona Spain, ES +2 more | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Microsoft-365-Engineer---AI--Copilot---Power-Platform_R58500?utm_source=zapply) |
+| **TD Synnex** | Microsoft 365 Engineer – AI, Copilot & Power Platform | Barcelona Spain, ES +2 more | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Microsoft-365-Engineer---AI--Copilot---Power-Platform_R58500?utm_source=zapply) |
 | **Boston Scientific** | Forward Deployed Engineer, AI & Automation - EMEA Urology | Madrid | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814241412?utm_source=zapply) |
 | **Celonis** | Associate Applied (AI) Value Engineer (Nordics) - Orbit Program | Madrid | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/7627660003?gh_jid=7627660003&utm_source=zapply) |
 | **Entrust** | AI Infrastructure Engineer - 12month FTC | Spain - Barcelona | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/Spain---Barcelona/AI-Infrastructure-Engineer---12month-FTC_R004566?utm_source=zapply) |
@@ -148,8 +148,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Board International** | Product Support Specialist (L3 Analyst) | Madrid, ES | First seen 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://boardinternationalsa.applytojob.com/apply/KWIUL8P8zi/Product-Support-Specialist-L3-Analyst?utm_source=zapply) |
-| **Board International** | Premium Support Specialist | Madrid, ES | First seen 17m | [<img src="images/apply.png" width="100" alt="Apply">](https://boardinternationalsa.applytojob.com/apply/TsPGeAMa1c/Premium-Support-Specialist?utm_source=zapply) |
+| **Board International** | Product Support Specialist (L3 Analyst) | Madrid, ES | First seen 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://boardinternationalsa.applytojob.com/apply/KWIUL8P8zi/Product-Support-Specialist-L3-Analyst?utm_source=zapply) |
+| **Board International** | Premium Support Specialist | Madrid, ES | First seen 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://boardinternationalsa.applytojob.com/apply/TsPGeAMa1c/Premium-Support-Specialist?utm_source=zapply) |
 | **KION Group** | Field Service Engineer | Gavà | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Field-Service-Engineer_JR-0100090?utm_source=zapply) |
 | **KION Group** | Field Service Engineer | Gavà | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Field-Service-Engineer_JR-0100067?utm_source=zapply) |
 | **KION Group** | Field Service Engineer | Coslada | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Coslada-Madrid-Spain/Field-Service-Engineer_JR-0099892?utm_source=zapply) |
@@ -194,11 +194,11 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Stryker** | Tender Specialist | Alcobendas | 10m | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Alcobendas-Spain/Tender-Specialist_R580328?utm_source=zapply) |
-| **Thermo Fisher Scientific** | CRA I/II - FSP - Spain | Madrid | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Madrid-Spain/CRA-I-II---FSP---Spain_R-01378822?utm_source=zapply) |
-| **Santander** | Organization Design & Process Specialist | Boadilla del Monte, ES | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Organization-Design---Process-Specialist_Req1644134-1?utm_source=zapply) |
-| **CrowdStrike** | Workplace Services Concierge, Madrid | Spain - Madrid, ES | 22m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Madrid/Workplace-Services-Concierge--Madrid_R31409?utm_source=zapply) |
-| **Arrow Electronics** | Field Sales Associate | ES-Alcobendas | 47m | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/ES-Alcobendas-Spain-Avenida-de-Europa/Field-Sales-Associate_R247861?utm_source=zapply) |
+| **Stryker** | Tender Specialist | Alcobendas | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Alcobendas-Spain/Tender-Specialist_R580328?utm_source=zapply) |
+| **Thermo Fisher Scientific** | CRA I/II - FSP - Spain | Madrid | 14m | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Madrid-Spain/CRA-I-II---FSP---Spain_R-01378822?utm_source=zapply) |
+| **Santander** | Organization Design & Process Specialist | Boadilla del Monte, ES | 24m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Organization-Design---Process-Specialist_Req1644134-1?utm_source=zapply) |
+| **CrowdStrike** | Workplace Services Concierge, Madrid | Spain - Madrid, ES | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Madrid/Workplace-Services-Concierge--Madrid_R31409?utm_source=zapply) |
+| **Arrow Electronics** | Field Sales Associate | ES-Alcobendas | 50m | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/ES-Alcobendas-Spain-Avenida-de-Europa/Field-Sales-Associate_R247861?utm_source=zapply) |
 | **ABB** | Robotics Technical Trainer | Sant Quirze del Valles | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Sant-Quirze-del-Valles-Barcelona-Spain/Connected-Care-Technical-Trainer_JR00053213-1?utm_source=zapply) |
 | **Fresenius Medical Care** | Auxiliar de Enfermería (León) | León | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Len-Leon-Spain/Clinical-Support_R0282116?utm_source=zapply) |
 | **Fresenius Medical Care** | Fisioterapeuta (Roselló) | ESP SP22 | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/ESP-SP22-0800---Barc-Rosello---Clinic/Fisioterapeuta--Rosell-_R0282625?utm_source=zapply) |
