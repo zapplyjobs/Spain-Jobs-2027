@@ -101,7 +101,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Cisco** | ASIC Physical Design Engineer | Barcelona | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Barcelona-Spain/ASIC-Physical-Design-Engineer_2034771?utm_source=zapply) |
+| **Cisco** | ASIC Physical Design Engineer | Barcelona | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Barcelona-Spain/ASIC-Physical-Design-Engineer_2034771?utm_source=zapply) |
 | **HP Inc** | Graduate Electrical Engineer | Sant Cugat del Valles | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Electrical-Engineer_UNI4620-1?utm_source=zapply) |
 | **Honeywell** | Test Engineer M/F/D | Spain | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163471?utm_source=zapply) |
 | **Hitachi** | Electrical Design Engineer | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Spain/Electrical-Design-Engineer_R0143188?utm_source=zapply) |
@@ -151,7 +151,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Iberdrola** | TECNICO/A SOPORTE ACCESO Y CONEXIÓN | Spain | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/Spain-Madrid/TECNICO-A-SOPORTE-ACCESO-Y-CONEXIN_R-33701-1?utm_source=zapply) |
+| **Iberdrola** | TECNICO/A SOPORTE ACCESO Y CONEXIÓN | Spain | 52m | [<img src="images/apply.png" width="100" alt="Apply">](https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/Spain-Madrid/TECNICO-A-SOPORTE-ACCESO-Y-CONEXIN_R-33701-1?utm_source=zapply) |
 | **KION Group** | Field Service Engineer | Gavà | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Field-Service-Engineer_JR-0100090?utm_source=zapply) |
 | **KION Group** | Field Service Engineer | Gavà | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Field-Service-Engineer_JR-0100067?utm_source=zapply) |
 | **KION Group** | Field Service Engineer | Coslada | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Coslada-Madrid-Spain/Field-Service-Engineer_JR-0099892?utm_source=zapply) |
@@ -200,9 +200,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Thermo Fisher Scientific** | CRA I/II - FSP - Spain | Madrid | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Madrid-Spain/CRA-I-II---FSP---Spain_R-01378822?utm_source=zapply) |
-| **Arrow Electronics** | Field Sales Representative | ES-Alcobendas | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/ES-Alcobendas-Spain-Avenida-de-Europa/Field-Sales-Representative_R249733?utm_source=zapply) |
-| **Arrow Electronics** | Field Sales Representative (Nutanix) | ES-Alcobendas | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/ES-Alcobendas-Spain-Avenida-de-Europa/Field-Sales-Representative--Nutanix-_R249732?utm_source=zapply) |
-| **CrowdStrike** | Workplace Services Concierge, Madrid | Spain - Madrid, ES | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Madrid/Workplace-Services-Concierge--Madrid_R31409?utm_source=zapply) |
+| **Arrow Electronics** | Field Sales Representative | ES-Alcobendas | 53m | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/ES-Alcobendas-Spain-Avenida-de-Europa/Field-Sales-Representative_R249733?utm_source=zapply) |
+| **Arrow Electronics** | Field Sales Representative (Nutanix) | ES-Alcobendas | 53m | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/ES-Alcobendas-Spain-Avenida-de-Europa/Field-Sales-Representative--Nutanix-_R249732?utm_source=zapply) |
+| **CrowdStrike** | Workplace Services Concierge, Madrid | Spain - Madrid, ES | 53m | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Madrid/Workplace-Services-Concierge--Madrid_R31409?utm_source=zapply) |
 | **KION Group** | Service Coordinator | Gavà | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Service-Coordinator_JR-0100606?utm_source=zapply) |
 | **Fresenius Medical Care** | Fisioterapeuta (Roselló) | ESP SP22 | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/ESP-SP22-0800---Barc-Rosello---Clinic/Fisioterapeuta--Rosell-_R0282625?utm_source=zapply) |
 | **Fresenius Medical Care** | Psicólogo/a (Roselló) | ESP SP22 | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/ESP-SP22-0800---Barc-Rosello---Clinic/Psiclogo-a--Rosell-_R0282624?utm_source=zapply) |
