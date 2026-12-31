@@ -110,7 +110,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Visa** | Analytics & Insights Delivery Analyst | ES - Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://visa.wd5.myworkdayjobs.com/Visa/job/ES---Madrid-Spain/Analytics---Insights-Delivery-Analyst_REF091536W?utm_source=zapply) |
-| **American Express** | Data Analyst - Regulatory Reporting | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018138?utm_source=zapply) |
+| **American Express** | Data Analyst - Regulatory Reporting | Madrid | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018138?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
 <p align="center"><a href="https://softwarejobs.dev/"><img src="images/softwarejobs-button.png" height="40" alt="See more jobs on softwarejobs.dev"></a></p>
@@ -122,7 +122,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **TD Synnex** | Microsoft 365 Engineer – AI, Copilot & Power Platform | Barcelona Spain, ES +2 more | 20m | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Microsoft-365-Engineer---AI--Copilot---Power-Platform_R58500?utm_source=zapply) |
+| **TD Synnex** | Microsoft 365 Engineer – AI, Copilot & Power Platform | Barcelona Spain, ES +2 more | 26m | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Microsoft-365-Engineer---AI--Copilot---Power-Platform_R58500?utm_source=zapply) |
 | **Boston Scientific** | Forward Deployed Engineer, AI & Automation - EMEA Urology | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814241412?utm_source=zapply) |
 | **Celonis** | Associate Applied (AI) Value Engineer (Nordics) - Orbit Program | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/celonis/jobs/7627660003?gh_jid=7627660003&utm_source=zapply) |
 | **Entrust** | AI Infrastructure Engineer - 12month FTC | Spain - Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/Spain---Barcelona/AI-Infrastructure-Engineer---12month-FTC_R004566?utm_source=zapply) |
@@ -187,16 +187,16 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Arrow Electronics** | Field Sales Associate | ES-Alcobendas | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/ES-Alcobendas-Spain-Avenida-de-Europa/Field-Sales-Associate_R247861?utm_source=zapply) |
-| **Santander** | Organization Design & Process Specialist | Boadilla del Monte, ES | 31m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Organization-Design---Process-Specialist_Req1644134-1?utm_source=zapply) |
-| **PTC** | Field Demand Generation Specialist | Barcelona | 45m | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Field-Demand-Generation-Specialist_JR113407-1?utm_source=zapply) |
-| **Stryker** | Tender Specialist | Alcobendas | 45m | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Alcobendas-Spain/Tender-Specialist_R580328?utm_source=zapply) |
+| **Arrow Electronics** | Field Sales Associate | ES-Alcobendas | 18m | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/ES-Alcobendas-Spain-Avenida-de-Europa/Field-Sales-Associate_R247861?utm_source=zapply) |
+| **Santander** | Organization Design & Process Specialist | Boadilla del Monte, ES | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Organization-Design---Process-Specialist_Req1644134-1?utm_source=zapply) |
+| **PTC** | Field Demand Generation Specialist | Barcelona | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Field-Demand-Generation-Specialist_JR113407-1?utm_source=zapply) |
+| **Stryker** | Tender Specialist | Alcobendas | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Alcobendas-Spain/Tender-Specialist_R580328?utm_source=zapply) |
 | **Mastercard** | Account Manager, Financial Institutions | Madrid | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Madrid-Spain-Cuatro-Torres/Account-Manager--Financial-Institutions_R-296551?utm_source=zapply) |
 | **Thermo Fisher Scientific** | CRA I/II - FSP - Spain | Madrid | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Madrid-Spain/CRA-I-II---FSP---Spain_R-01378822?utm_source=zapply) |
 | **ABB** | Robotics Technical Trainer | Sant Quirze del Valles | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Sant-Quirze-del-Valles-Barcelona-Spain/Connected-Care-Technical-Trainer_JR00053213-1?utm_source=zapply) |
 | **Fresenius Medical Care** | Auxiliar de Enfermería (León) | León | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Len-Leon-Spain/Clinical-Support_R0282116?utm_source=zapply) |
 | **CrowdStrike** | Workplace Services Concierge, Madrid | Spain - Madrid, ES | 6h | [<img src="images/apply.png" width="100" alt="Apply">](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Madrid/Workplace-Services-Concierge--Madrid_R31409?utm_source=zapply) |
-| **Emerson Electric** | Service Manager | Spain | 23h | [<img src="images/apply.png" width="100" alt="Apply">](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011973?utm_source=zapply) |
+| **Emerson Electric** | Service Manager | Spain | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011973?utm_source=zapply) |
 | **Arrow Electronics** | Field Sales Representative | ES-Alcobendas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/ES-Alcobendas-Spain-Avenida-de-Europa/Field-Sales-Representative_R249733?utm_source=zapply) |
 | **Arrow Electronics** | Field Sales Representative (Nutanix) | ES-Alcobendas | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://arrow.wd1.myworkdayjobs.com/AC/job/ES-Alcobendas-Spain-Avenida-de-Europa/Field-Sales-Representative--Nutanix-_R249732?utm_source=zapply) |
 | **Trinzic** | UABOS Spain LN: WRM Equipment Operator | Seville | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Seville-Spain/UABOS-Spain-LN--WRM-Equipment-Operator_R3002595?utm_source=zapply) |
@@ -220,8 +220,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Johnson Controls** | Source Tagging Manager - A Coruña | Coruna - A Coruna - Spain, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jci.wd5.myworkdayjobs.com/JCI/job/Coruna---A-Coruna---Spain/Source-Tagging-Manager---A-Corua_WD30288143-1?utm_source=zapply) |
 | **Boston Scientific** | Solution Partner, Healthcare Solutions & Partnerships Spain | Madrid ES-M +1 more | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://bostonscientific.eightfold.ai/careers/job/563602814129886?utm_source=zapply) |
 | **Red Bull** | On Premise Marketing Project Specialist - Temporary | Madrid, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/RedBull/744000169106869?utm_source=zapply) |
-| **American Express** | Compliance Analyst | Madrid | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016192?utm_source=zapply) |
-| **American Express** | Compliance Analyst | Madrid | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018425?utm_source=zapply) |
+| **American Express** | Compliance Analyst | Madrid | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016192?utm_source=zapply) |
+| **American Express** | Compliance Analyst | Madrid | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018425?utm_source=zapply) |
 | **Clarivate** | Product Manager | Spain Barcelona, ES +1 more | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://clarivate.wd3.myworkdayjobs.com/Clarivate_Careers/job/Spain---Barcelona/Product-Manager_JREQ137360-1?utm_source=zapply) |
 | **HP Inc** | Graduate Product Engineer | Sant Cugat del Valles | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Graduate-Product-Engineer_UNI4624-1?utm_source=zapply) |
 | **HP Inc** | Presales Workstation Technologist - Advanced Compute Solutions | Sant Cugat del Valles | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Presales-Workstation-Technologist---Advanced-Compute-Solutions_3171540-1?utm_source=zapply) |
@@ -234,7 +234,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Abbott** | Medical Sales Representative - ANI - País Vasco | Spain - Madrid, ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/Medical-Sales-Representative---ANI---Pas-Vasco_31170502?utm_source=zapply) |
 | **Abbott** | Medical Sales Representative - ANI - Alicante/Murcia | Spain - Madrid, ES | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/Medical-Sales-Representative---ANI---Alicante-Murcia_31170475?utm_source=zapply) |
 | **Thermo Fisher Scientific** | CRA Trainee | Madrid | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Madrid-Spain/CRA-Trainee_R-01373956?utm_source=zapply) |
-| **Honeywell** | Technical Solutions Consultant - Process Automation - BESS and POWER m/f/d/ | Madrid | 6d | [<img src="images/apply.png" width="100" alt="Apply">](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159654?utm_source=zapply) |
+| **Honeywell** | Technical Solutions Consultant - Process Automation - BESS and POWER m/f/d/ | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159654?utm_source=zapply) |
 | **Hitachi** | Quality Specialist | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Spain/Quality-Specialist_R0154306-1?utm_source=zapply) |
 | **Iberdrola** | DELINEANTE PROYECTISTA MADRID Y VALENCIA | Spain | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://iberdrola.wd3.myworkdayjobs.com/Iberdrola/job/Spain-Madrid/DELINEANTE-PROYECTISTA-MADRID-Y-VALENCIA_R-34693?utm_source=zapply) |
 | **Dow Jones** | Content Quality Analyst | Spain - Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Content-Quality-Analyst_Job_Req_54918-1?utm_source=zapply) |
@@ -398,6 +398,6 @@ Questions or a different use? Open an issue. We say yes more often than not.
 
 ---
 
-**Last Updated**: December 30, 2026
+**Last Updated**: December 31, 2026
 
 </div>
