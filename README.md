@@ -16,7 +16,7 @@
 <p align="center">🚀 Jobs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spain%20Jobs-296-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
+  <img src="https://img.shields.io/badge/Spain%20Jobs-295-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
   <img src="https://img.shields.io/badge/Operations%20%26%20Support-36-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
   <img src="https://img.shields.io/badge/Companies-83-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
@@ -179,16 +179,16 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Red Hat** | Associate Consultant | Not specified | 15m | [<img src="images/apply.png" width="100" alt="Apply">](https://redhat.wd5.myworkdayjobs.com/jobs/job/Remote-Spain/Associate-Consultant_R-060997-1?utm_source=zapply) |
+| **Red Hat** | Associate Consultant | Not specified | 11m | [<img src="images/apply.png" width="100" alt="Apply">](https://redhat.wd5.myworkdayjobs.com/jobs/job/Remote-Spain/Associate-Consultant_R-060997-1?utm_source=zapply) |
 | **Johnson & Johnson** | Account Representative Endomech&Energy, Alicante y Albacete | Alicante | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Alicante-Spain/Account-Representative-Endomech-Energy--Alicante-y-Albacete_R-117015?utm_source=zapply) |
 | **Johnson & Johnson** | Therapy and Business development Consultant, south Spain (Maternity Cover) | Murcia Region of Murcia Spain,... | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Murcia-Region-of-Murcia-Spain/Therapy-and-Business-development-Consultant--south-Spain--Maternity-Cover-_R-116453?utm_source=zapply) |
 | **Merck & Co.** | Especialista en Garantía de Calidad | ESP - Salamanca - Salamanca, ES | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ESP---Salamanca---Salamanca-El-Montalvo-Parc39/Especialista-en-Garanta-de-Calidad_R430925-1?utm_source=zapply) |
 | **Merck & Co.** | Especialista en Revisión de Calidad de Producto | ESP - Salamanca - Salamanca, ES | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ESP---Salamanca---Salamanca-El-Montalvo-Parc39/Especialista-en-Revisin-de-Calidad-de-Producto_R431795-1?utm_source=zapply) |
 | **GE Vernova** | Installation Engineer | Barcelona, ES | 8h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Installation-Engineer_R5055354-2?utm_source=zapply) |
 | **Axon** | Events Specialist | Madrid | 15h | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8247098003?utm_source=zapply) |
+| **TD Synnex** | Workplace Conduct Investigations Manager  (Spanish & English Required) | Barcelona Spain +9 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Workplace-Conduct-Investigations-Manager---Spanish---English-Required-_R59103?utm_source=zapply) |
 | **Stryker** | Associate Project Manager, Southern Europe | Madrid Spain, ES +1 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Madrid-Spain/Associate-Project-Manager--Southern-Europe_R580927?utm_source=zapply) |
 | **Palo Alto Networks** | Renewal Manager 2 |  | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Spain---Barcelona---Glories/Renewal-Manager-2_JR-025219-1?utm_source=zapply) |
-| **TD Synnex** | Workplace Conduct Investigations Manager  (Spanish & English Required) | Barcelona Spain +9 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Workplace-Conduct-Investigations-Manager---Spanish---English-Required-_R59103?utm_source=zapply) |
 | **Medtronic** | Sales Representative | Oviedo Asturias Spain, ES +1 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Oviedo-Asturias-Spain/Sales-Representative_R83656-1?utm_source=zapply) |
 | **PTC** | Field Demand Generation Specialist | Barcelona | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://ptc.wd1.myworkdayjobs.com/ptc/job/Barcelona-Spain/Field-Demand-Generation-Specialist_JR113407-1?utm_source=zapply) |
 | **Santander** | Organization Design & Process Specialist | Boadilla del Monte, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boadilla-del-Monte/Organization-Design---Process-Specialist_Req1644134-1?utm_source=zapply) |
@@ -210,8 +210,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sopra Steria** | Administrador/a Backup & Storage con inglés alto B2/C1 | Getafe, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000169234389?utm_source=zapply) |
 | **Sopra Steria** | API Platform Engineer (Apigee) | Alacant, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000169217989?utm_source=zapply) |
 | **KION Group** | Service Coordinator | Gavà | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Gav-Barcelona-Spain/Service-Coordinator_JR-0100606?utm_source=zapply) |
-| **TD Synnex** | AWS Marketplace R&D Product Manager | Barcelona Spain, ES +2 more | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/AWS-Marketplace-R-D-Product-Manager_R48723?utm_source=zapply) |
 | **PayPal** | Account Executive, SMB Outbound | Madrid | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://paypal.wd1.myworkdayjobs.com/jobs/job/Madrid-Spain/Account-Representative--Small-and-Medium-Business_R0137390?utm_source=zapply) |
+| **TD Synnex** | AWS Marketplace R&D Product Manager | Barcelona Spain, ES +2 more | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/AWS-Marketplace-R-D-Product-Manager_R48723?utm_source=zapply) |
 | **Bureau Veritas** | Cordoba Coordinadora de Seguridad y Salud Córdoba | Spain | First seen 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Cordoba-Coordinadora-de-Seguridad-y-Salud-C%C3%B3rdoba/1469564333/?utm_source=zapply) |
 | **HP Inc** | Sales Coach – Multi Country Sales Center | Sant Cugat del Valles | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Sales-Coach---Multi-Country-Sales-Center_3169549-1?utm_source=zapply) |
 | **Pfizer** | Medical Communications and Content - Italy (Temporary 1 year) | Spain - Madrid | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Spain---Madrid/Medical-Communications-and-Content---Italy--Temporary-1-year-_4968990?utm_source=zapply) |
@@ -247,8 +247,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Abbott** | Medical Sales Representative - ANI - País Vasco | Spain - Madrid, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/Medical-Sales-Representative---ANI---Pas-Vasco_31170502?utm_source=zapply) |
 | **Abbott** | Medical Sales Representative - ANI - Alicante/Murcia | Spain - Madrid, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/Medical-Sales-Representative---ANI---Alicante-Murcia_31170475?utm_source=zapply) |
 | **Wabtec** | Application Engineer | Derio, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/Wabtec/3743990017601716?utm_source=zapply) |
-| **Dow Jones** | Content Quality Analyst | Spain - Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Content-Quality-Analyst_Job_Req_54918-1?utm_source=zapply) |
 | **Cigna** | Business Communications Manager | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Madrid-Spain/Business-Communications-Manager_26015363-1?utm_source=zapply) |
+| **Dow Jones** | Content Quality Analyst | Spain - Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career/job/Spain---Barcelona/Content-Quality-Analyst_Job_Req_54918-1?utm_source=zapply) |
 | **Bosch Group** | Polish Customer Service Agent | Barcelona, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/BoschGroup/744000168692684?utm_source=zapply) |
 | **Avis Budget Group** | Rental Sales Agent | Madrid Aeropuerto, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/Madrid-Aeropuerto/Rental-Sales-Agent_R0192345?utm_source=zapply) |
 | **AstraZeneca** | Stratgic Scientific Advisor Breast Cancer | Spain - Madrid, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/Spain---Madrid/Stratgic-Scientific-Advisor-Breast-Cancer-Small-Molecules_R-267187?utm_source=zapply) |
@@ -365,7 +365,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 296 current opportunities from 83 companies**
+**🎯 295 current opportunities from 83 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
