@@ -16,8 +16,8 @@
 <p align="center">🚀 Jobs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spain%20Jobs-259-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
-  <img src="https://img.shields.io/badge/Operations%20%26%20Support-30-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
+  <img src="https://img.shields.io/badge/Spain%20Jobs-258-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
+  <img src="https://img.shields.io/badge/Operations%20%26%20Support-29-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
   <img src="https://img.shields.io/badge/Companies-78-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **GE Vernova** | Systems Engineer Specialist– Electrical Control Systems | Zamudio, ES | 43m | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Systems-Engineer-Specialist--Electrical-Control-Systems_R5063269-1?utm_source=zapply) |
+| **GE Vernova** | Systems Engineer Specialist– Electrical Control Systems | Zamudio, ES | 51m | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Systems-Engineer-Specialist--Electrical-Control-Systems_R5063269-1?utm_source=zapply) |
 | **GE Vernova** | Protection & Control Systems Engineer | Zamudio, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Protection---Control-Systems-Engineer_R5062415-1?utm_source=zapply) |
 | **TD Synnex** | Cloud Labs- Product Manager | Barcelona | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Cloud-Labs--Product-Manager_R56632?utm_source=zapply) |
 | **Sopra Steria** | Backend Microservicios con Inglés | Madrid, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000169105889?utm_source=zapply) |
@@ -158,7 +158,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **ABB** | Field Service Engineer - Process Automation | Madrid | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Madrid-Madrid-Spain/Field-Service-Engineer---Process-Automation_JR00056618?utm_source=zapply) |
 | **Hudl** | Customer Success Manager II - Basketball | Barcelona | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8493572?utm_source=zapply) |
 | **Bureau Veritas** | Merida Técnicoa Proyectos Campo Badajoz | Spain | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Merida-T%C3%A9cnicoa-Proyectos-Campo-Badajoz/1468094833/?utm_source=zapply) |
-| **Stryker** | Medical Field Service Engineer - Spain | Barcelona | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Barcelona-Spain/Medical-Field-Service-Engineer---Spain_R579027?utm_source=zapply) |
 | **JetBrains** | Technical Program Manager - Business Systems | Berlin +8 more | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/jetbrains/jobs/5043066101?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
@@ -171,9 +170,10 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Abbott** | CAS Specialist - Cadiz - CORE LABS | Spain - Madrid | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/CAS-Specialist---Cadiz---CORE-LABS_31170874?utm_source=zapply) |
-| **Abbott** | CAS Specialist - Levante - CORE LABS | Spain - Madrid, ES | 33m | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/CAS-Specialist---Levante---CORE-LABS_31170872?utm_source=zapply) |
+| **Abbott** | CAS Specialist - Cadiz - CORE LABS | Spain - Madrid | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/CAS-Specialist---Cadiz---CORE-LABS_31170874?utm_source=zapply) |
+| **Abbott** | CAS Specialist - Levante - CORE LABS | Spain - Madrid, ES | 41m | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/CAS-Specialist---Levante---CORE-LABS_31170872?utm_source=zapply) |
 | **Red Hat** | Associate Consultant | Not specified | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://redhat.wd5.myworkdayjobs.com/jobs/job/Remote-Spain/Associate-Consultant_R-060997-1?utm_source=zapply) |
+| **TD Synnex** | Workplace Conduct Investigations Manager  (Spanish & English Required) | Barcelona Spain, ES +9 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Workplace-Conduct-Investigations-Manager---Spanish---English-Required-_R59103?utm_source=zapply) |
 | **Stryker** | Associate Project Manager, Southern Europe | Madrid Spain, ES +1 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Madrid-Spain/Associate-Project-Manager--Southern-Europe_R580927?utm_source=zapply) |
 | **Medtronic** | Sales Representative | Oviedo Asturias Spain, ES +1 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Oviedo-Asturias-Spain/Sales-Representative_R83656-1?utm_source=zapply) |
 | **Palo Alto Networks** | Renewal Manager 2 |  | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Spain---Barcelona---Glories/Renewal-Manager-2_JR-025219-1?utm_source=zapply) |
@@ -182,7 +182,6 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Merck & Co.** | Especialista en Garantía de Calidad | ESP - Salamanca - Salamanca, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ESP---Salamanca---Salamanca-El-Montalvo-Parc39/Especialista-en-Garanta-de-Calidad_R430925-1?utm_source=zapply) |
 | **Merck & Co.** | Especialista en Revisión de Calidad de Producto | ESP - Salamanca - Salamanca, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ESP---Salamanca---Salamanca-El-Montalvo-Parc39/Especialista-en-Revisin-de-Calidad-de-Producto_R431795-1?utm_source=zapply) |
 | **GE Vernova** | Installation Engineer | Barcelona, ES | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Installation-Engineer_R5055354-2?utm_source=zapply) |
-| **TD Synnex** | Workplace Conduct Investigations Manager  (Spanish & English Required) | Barcelona Spain, ES +9 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Workplace-Conduct-Investigations-Manager---Spanish---English-Required-_R59103?utm_source=zapply) |
 | **Axon** | Events Specialist | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/axon/jobs/8247098003?utm_source=zapply) |
 | **American Express** | Customer Service Credit Specialist - German Speaker | Madrid | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014947?utm_source=zapply) |
 | **Mastercard** | Account Manager, Financial Institutions | Madrid | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Madrid-Spain-Cuatro-Torres/Account-Manager--Financial-Institutions_R-296551?utm_source=zapply) |
@@ -207,9 +206,9 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Sopra Steria** | API Platform Engineer (Apigee) | Alacant, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000169217989?utm_source=zapply) |
 | **Trinzic** | UABOS Spain LN: WRM Equipment Operator | Seville | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Seville-Spain/UABOS-Spain-LN--WRM-Equipment-Operator_R3002595?utm_source=zapply) |
 | **Bureau Veritas** | Cordoba Coordinadora de Seguridad y Salud Córdoba | Spain | First seen 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Cordoba-Coordinadora-de-Seguridad-y-Salud-C%C3%B3rdoba/1469564333/?utm_source=zapply) |
+| **Pfizer** | Medical Communications and Content - Italy (Temporary 1 year) | Spain - Madrid | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Spain---Madrid/Medical-Communications-and-Content---Italy--Temporary-1-year-_4968990?utm_source=zapply) |
 | **Stryker** | Sales Associate | Santander | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Santander-Spain/Sales-Associate_R580073?utm_source=zapply) |
 | **Johnson & Johnson** | Ultrasound Clinical Specialist- Spain | Madrid | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Madrid-Spain/Ultrasound-Clinical-Specialist--EMEA_R-109747?utm_source=zapply) |
-| **Pfizer** | Medical Communications and Content - Italy (Temporary 1 year) | Spain - Madrid | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/Spain---Madrid/Medical-Communications-and-Content---Italy--Temporary-1-year-_4968990?utm_source=zapply) |
 | **HP Inc** | Sales Coach – Multi Country Sales Center | Sant Cugat del Valles | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Sant-Cugat-del-Valles-Barcelona-Spain/Sales-Coach---Multi-Country-Sales-Center_3169549-1?utm_source=zapply) |
 | **Hitachi** | IT/OT System Engineer | Madrid Spain, ES +1 more | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Madrid-Spain/IT-OT-System-Engineer_R0152744?utm_source=zapply) |
 | **Air Liquide** | ASISTENCIAL | Spain | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-PINTO/ASISTENCIAL_R10107808?utm_source=zapply) |
@@ -357,7 +356,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 259 current opportunities from 78 companies**
+**🎯 258 current opportunities from 78 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
