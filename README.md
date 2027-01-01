@@ -16,8 +16,8 @@
 <p align="center">🚀 Jobs across Spain in tech, finance, healthcare, and more. Postings are shown in their original language, updated every 10 minutes.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Spain%20Jobs-289-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
-  <img src="https://img.shields.io/badge/Operations%20%26%20Support-34-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
+  <img src="https://img.shields.io/badge/Spain%20Jobs-285-3FB950?style=flat&logo=briefcase" height="30" alt="Spain Jobs">
+  <img src="https://img.shields.io/badge/Operations%20%26%20Support-32-2F81F7?style=flat&logo=briefcase" height="30" alt="Operations & Support">
   <img src="https://img.shields.io/badge/Companies-81-C79100?style=flat&logo=building" height="30" alt="Companies hiring">
   <img src="https://img.shields.io/badge/Updated%20every%2010%20minutes-A371F7?style=flat&logo=clock" height="30" alt="Updated every 10 minutes">
 </p>
@@ -164,7 +164,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | **Bureau Veritas** | Merida Técnicoa Proyectos Campo Badajoz | Spain | First seen 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://careers.bureauveritas.com/Spain/job/Merida-T%C3%A9cnicoa-Proyectos-Campo-Badajoz/1468094833/?utm_source=zapply) |
 | **Stryker** | Medical Field Service Engineer - Spain | Barcelona | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Barcelona-Spain/Medical-Field-Service-Engineer---Spain_R579027?utm_source=zapply) |
 | **GE Vernova** | Field Service Application Engineer | Zamudio, ES | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Field-Service-Application-Engineer_R5060899-1?utm_source=zapply) |
-| **Hudl** | Customer Success Manager II - Arabic or Turkish speaking | Barcelona | 1w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8500385?utm_source=zapply) |
+| **Hudl** | Customer Success Manager II - Arabic or Turkish speaking | Barcelona | 2w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.greenhouse.io/hudl/jobs/8500385?utm_source=zapply) |
 | **JetBrains** | Technical Program Manager - Business Systems | Berlin +8 more | 3w | [<img src="images/apply.png" width="100" alt="Apply">](https://job-boards.eu.greenhouse.io/jetbrains/jobs/5043066101?utm_source=zapply) |
 
 <p align="center">Apply for more jobs at</p>
@@ -178,8 +178,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
 | **Red Hat** | Associate Consultant | Not specified | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://redhat.wd5.myworkdayjobs.com/jobs/job/Remote-Spain/Associate-Consultant_R-060997-1?utm_source=zapply) |
-| **Johnson & Johnson** | Account Representative Endomech&Energy, Alicante y Albacete | Alicante | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Alicante-Spain/Account-Representative-Endomech-Energy--Alicante-y-Albacete_R-117015?utm_source=zapply) |
-| **Johnson & Johnson** | Therapy and Business development Consultant, south Spain (Maternity Cover) | Murcia Region of Murcia Spain,... | 2h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Murcia-Region-of-Murcia-Spain/Therapy-and-Business-development-Consultant--south-Spain--Maternity-Cover-_R-116453?utm_source=zapply) |
+| **Johnson & Johnson** | Account Representative Endomech&Energy, Alicante y Albacete | Alicante | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Alicante-Spain/Account-Representative-Endomech-Energy--Alicante-y-Albacete_R-117015?utm_source=zapply) |
+| **Johnson & Johnson** | Therapy and Business development Consultant, south Spain (Maternity Cover) | Murcia Region of Murcia Spain,... | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://jj.wd5.myworkdayjobs.com/jj/job/Murcia-Region-of-Murcia-Spain/Therapy-and-Business-development-Consultant--south-Spain--Maternity-Cover-_R-116453?utm_source=zapply) |
 | **Merck & Co.** | Especialista en Garantía de Calidad | ESP - Salamanca - Salamanca, ES | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ESP---Salamanca---Salamanca-El-Montalvo-Parc39/Especialista-en-Garanta-de-Calidad_R430925-1?utm_source=zapply) |
 | **Merck & Co.** | Especialista en Revisión de Calidad de Producto | ESP - Salamanca - Salamanca, ES | 3h | [<img src="images/apply.png" width="100" alt="Apply">](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ESP---Salamanca---Salamanca-El-Montalvo-Parc39/Especialista-en-Revisin-de-Calidad-de-Producto_R431795-1?utm_source=zapply) |
 | **GE Vernova** | Installation Engineer | Barcelona, ES | 9h | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Barcelona/Installation-Engineer_R5055354-2?utm_source=zapply) |
@@ -363,7 +363,7 @@ Questions? Create a miscellaneous issue, and we'll assist! 🙏
 
 <div align="center">
 
-**🎯 289 current opportunities from 81 companies**
+**🎯 285 current opportunities from 81 companies**
 
 **Found this helpful? Give it a ⭐ to support Zapply!**
 
