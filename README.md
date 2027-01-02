@@ -170,8 +170,8 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Abbott** | CAS Specialist - Cadiz - CORE LABS | Spain - Madrid | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/CAS-Specialist---Cadiz---CORE-LABS_31170874?utm_source=zapply) |
-| **Abbott** | CAS Specialist - Levante - CORE LABS | Spain - Madrid, ES | 8m | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/CAS-Specialist---Levante---CORE-LABS_31170872?utm_source=zapply) |
+| **Abbott** | CAS Specialist - Cadiz - CORE LABS | Spain - Madrid | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/CAS-Specialist---Cadiz---CORE-LABS_31170874?utm_source=zapply) |
+| **Abbott** | CAS Specialist - Levante - CORE LABS | Spain - Madrid, ES | 13m | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/CAS-Specialist---Levante---CORE-LABS_31170872?utm_source=zapply) |
 | **Red Hat** | Associate Consultant | Not specified | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://redhat.wd5.myworkdayjobs.com/jobs/job/Remote-Spain/Associate-Consultant_R-060997-1?utm_source=zapply) |
 | **Palo Alto Networks** | Renewal Manager 2 |  | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Spain---Barcelona---Glories/Renewal-Manager-2_JR-025219-1?utm_source=zapply) |
 | **TD Synnex** | Workplace Conduct Investigations Manager  (Spanish & English Required) | Barcelona Spain, ES +9 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Workplace-Conduct-Investigations-Manager---Spanish---English-Required-_R59103?utm_source=zapply) |
