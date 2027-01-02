@@ -65,7 +65,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **GE Vernova** | Systems Engineer Specialist– Electrical Control Systems | Zamudio, ES | 37m | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Systems-Engineer-Specialist--Electrical-Control-Systems_R5063269-1?utm_source=zapply) |
+| **GE Vernova** | Systems Engineer Specialist– Electrical Control Systems | Zamudio, ES | 42m | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Systems-Engineer-Specialist--Electrical-Control-Systems_R5063269-1?utm_source=zapply) |
 | **GE Vernova** | Protection & Control Systems Engineer | Zamudio, ES | 2d | [<img src="images/apply.png" width="100" alt="Apply">](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Zamudio/Protection---Control-Systems-Engineer_R5062415-1?utm_source=zapply) |
 | **TD Synnex** | Cloud Labs- Product Manager | Barcelona, ES | 3d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Cloud-Labs--Product-Manager_R56632?utm_source=zapply) |
 | **Sopra Steria** | Backend Microservicios con Inglés | Madrid, ES | 4d | [<img src="images/apply.png" width="100" alt="Apply">](https://jobs.smartrecruiters.com/SopraSteria1/744000169105889?utm_source=zapply) |
@@ -170,7 +170,7 @@ Connect and seek advice from a growing network of fellow students and new grads.
 
 | Company | Role | Location | Posted | **Apply** |
 |---------|------|----------|--------|----------|
-| **Red Hat** | Associate Consultant | Not specified | 7m | [<img src="images/apply.png" width="100" alt="Apply">](https://redhat.wd5.myworkdayjobs.com/jobs/job/Remote-Spain/Associate-Consultant_R-060997-1?utm_source=zapply) |
+| **Red Hat** | Associate Consultant | Not specified | 12m | [<img src="images/apply.png" width="100" alt="Apply">](https://redhat.wd5.myworkdayjobs.com/jobs/job/Remote-Spain/Associate-Consultant_R-060997-1?utm_source=zapply) |
 | **Abbott** | CAS Specialist - Cadiz - CORE LABS | Spain - Madrid | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/CAS-Specialist---Cadiz---CORE-LABS_31170874?utm_source=zapply) |
 | **Abbott** | CAS Specialist - Levante - CORE LABS | Spain - Madrid, ES | 1h | [<img src="images/apply.png" width="100" alt="Apply">](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Spain---Madrid/CAS-Specialist---Levante---CORE-LABS_31170872?utm_source=zapply) |
 | **TD Synnex** | Workplace Conduct Investigations Manager  (Spanish & English Required) | Barcelona Spain, ES +9 more | 1d | [<img src="images/apply.png" width="100" alt="Apply">](https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Barcelona-Spain/Workplace-Conduct-Investigations-Manager---Spanish---English-Required-_R59103?utm_source=zapply) |
